@@ -1,9 +1,9 @@
-# Market basket index — 28 November 2026
+# Market basket index — 29 November 2026
 
-- Period: 11 Sep 2026 to 28 Nov 2026 (78 days)
+- Period: 11 Sep 2026 to 29 Nov 2026 (79 days)
 - **Food & non-alcoholic beverages: 105.56** (+5.56%)
-- Whole basket (incl. household & personal care): 108.98 (+8.98%)
-- Food at the same pace for a year would be: +28.8%
+- Whole basket (incl. household & personal care): 108.96 (+8.96%)
+- Food at the same pace for a year would be: +28.4%
 
 ## By store (food index, each on its own products)
 
@@ -20,11 +20,11 @@
 | dairy_eggs | 106.48 | +6.48% |
 | drinks | 102.58 | +2.58% |
 | fruit_nuts | 110.07 | +10.07% |
-| household | 109.08 | +9.08% |
+| household | 109.04 | +9.04% |
 | meat | 104.84 | +4.84% |
 | oils_fats | 102.99 | +2.99% |
 | other_food | 109.08 | +9.08% |
-| personal_care | 127.42 | +27.42% |
+| personal_care | 127.37 | +27.37% |
 | sugar_sweets | 104.85 | +4.85% |
 | tea_coffee | 104.06 | +4.06% |
 | vegetables_pulses | 103.03 | +3.03% |
@@ -2426,3 +2426,6 @@
 | 2026-11-28 | migros-13000297 | 99.95 | 159.95 |
 | 2026-11-28 | migros-13025476 | 134.95 | 99.95 |
 | 2026-11-28 | migros-16290040 | 619.46 | 325.98 |
+| 2026-11-29 | migros-31310082 | 299.93 | 141.43 |
+| 2026-11-29 | migros-34046500 | 324.95 | 184.00 |
+| 2026-11-29 | migros-34046501 | 299.95 | 170.00 |
