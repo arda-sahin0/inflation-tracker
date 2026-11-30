@@ -1,33 +1,33 @@
-# Market basket index — 29 November 2026
+# Market basket index — 30 November 2026
 
-- Period: 11 Sep 2026 to 29 Nov 2026 (79 days)
-- **Food & non-alcoholic beverages: 105.56** (+5.56%)
-- Whole basket (incl. household & personal care): 108.96 (+8.96%)
-- Food at the same pace for a year would be: +28.4%
+- Period: 11 Sep 2026 to 30 Nov 2026 (80 days)
+- **Food & non-alcoholic beverages: 105.60** (+5.60%)
+- Whole basket (incl. household & personal care): 109.01 (+9.01%)
+- Food at the same pace for a year would be: +28.2%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
-| a101 | 104.01 | +4.01% |
-| migros | 106.61 | +6.61% |
+| a101 | 104.03 | +4.03% |
+| migros | 106.68 | +6.68% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
 | bread_cereals | 107.59 | +7.59% |
-| dairy_eggs | 106.48 | +6.48% |
-| drinks | 102.58 | +2.58% |
+| dairy_eggs | 106.53 | +6.53% |
+| drinks | 102.75 | +2.75% |
 | fruit_nuts | 110.07 | +10.07% |
-| household | 109.04 | +9.04% |
-| meat | 104.84 | +4.84% |
+| household | 109.17 | +9.17% |
+| meat | 105.00 | +5.00% |
 | oils_fats | 102.99 | +2.99% |
 | other_food | 109.08 | +9.08% |
-| personal_care | 127.37 | +27.37% |
+| personal_care | 127.29 | +27.29% |
 | sugar_sweets | 104.85 | +4.85% |
-| tea_coffee | 104.06 | +4.06% |
-| vegetables_pulses | 103.03 | +3.03% |
+| tea_coffee | 104.09 | +4.09% |
+| vegetables_pulses | 103.04 | +3.04% |
 
 ## Biggest movers since the start
 
@@ -38,8 +38,8 @@
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 129.32 | +210.5% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
 | Hıyar Kg | migros | 115.50 | +175.3% |
+| Erüst Salata Karışık 150 G | migros | 666.33 | -58.6% |
 | Yumoş Extra Amber Konsantre Yumuşatıcı Pouch 1200 Ml | migros | 83.29 | -60.8% |
-| Omo Active Cold Power Siyahlar Sıvı Deterjan 2500 Ml | migros | 99.98 | -62.1% |
 | Omo Cold Power Sık Yıkananlar Tüm Renkler Sıvı Deterjan 2500 Ml | migros | 99.98 | -62.1% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
 | Toblerone Sütlü Çikolata 100 G  | a101 | 890.00 | -73.8% |
@@ -2429,3 +2429,15 @@
 | 2026-11-29 | migros-31310082 | 299.93 | 141.43 |
 | 2026-11-29 | migros-34046500 | 324.95 | 184.00 |
 | 2026-11-29 | migros-34046501 | 299.95 | 170.00 |
+| 2026-11-30 | a101-13001284 | 37.50 | 55.00 |
+| 2026-11-30 | migros-03211601 | 799.00 | 1109.50 |
+| 2026-11-30 | migros-08062310 | 7.30 | 10.99 |
+| 2026-11-30 | migros-13000308 | 74.95 | 139.95 |
+| 2026-11-30 | migros-28090000 | 199.50 | 251.95 |
+| 2026-11-30 | migros-34010467 | 5866.00 | 3999.33 |
+| 2026-11-30 | migros-34010539 | 5199.33 | 3599.33 |
+| 2026-11-30 | migros-34015632 | 5199.33 | 3599.33 |
+| 2026-11-30 | migros-34040283 | 319.95 | 219.95 |
+| 2026-11-30 | migros-34046485 | 319.95 | 219.95 |
+| 2026-11-30 | migros-34046509 | 319.95 | 219.95 |
+| 2026-11-30 | migros-34374208 | 624.88 | 824.88 |
