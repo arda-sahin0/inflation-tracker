@@ -1,33 +1,33 @@
-# Market basket index — 05 December 2026
+# Market basket index — 06 December 2026
 
-- Period: 11 Sep 2026 to 05 Dec 2026 (85 days)
-- **Food & non-alcoholic beverages: 106.04** (+6.04%)
-- Whole basket (incl. household & personal care): 109.70 (+9.70%)
-- Food at the same pace for a year would be: +28.6%
+- Period: 11 Sep 2026 to 06 Dec 2026 (86 days)
+- **Food & non-alcoholic beverages: 106.02** (+6.02%)
+- Whole basket (incl. household & personal care): 109.65 (+9.65%)
+- Food at the same pace for a year would be: +28.2%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.30 | +7.30% |
+| migros | 107.28 | +7.28% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 108.21 | +8.21% |
+| bread_cereals | 108.19 | +8.19% |
 | dairy_eggs | 106.66 | +6.66% |
-| drinks | 103.09 | +3.09% |
-| fruit_nuts | 110.31 | +10.31% |
-| household | 110.17 | +10.17% |
+| drinks | 103.06 | +3.06% |
+| fruit_nuts | 110.18 | +10.18% |
+| household | 110.14 | +10.14% |
 | meat | 104.36 | +4.36% |
 | oils_fats | 104.06 | +4.06% |
 | other_food | 109.49 | +9.49% |
-| personal_care | 128.77 | +28.77% |
+| personal_care | 128.56 | +28.56% |
 | sugar_sweets | 104.62 | +4.62% |
 | tea_coffee | 106.49 | +6.49% |
-| vegetables_pulses | 103.07 | +3.07% |
+| vegetables_pulses | 103.11 | +3.11% |
 
 ## Biggest movers since the start
 
@@ -3025,3 +3025,15 @@
 | 2026-12-05 | migros-34346288 | 1299.75 | 1749.75 |
 | 2026-12-05 | migros-35050412 | 5799.00 | 2599.00 |
 | 2026-12-05 | migros-35060406 | 5799.00 | 2599.00 |
+| 2026-12-06 | migros-07012574 | 1199.00 | 680.00 |
+| 2026-12-06 | migros-08011751 | 223.30 | 133.30 |
+| 2026-12-06 | migros-28190000 | 62.95 | 83.95 |
+| 2026-12-06 | migros-28293023 | 83.95 | 104.95 |
+| 2026-12-06 | migros-30560212 | 76.74 | 44.75 |
+| 2026-12-06 | migros-30560213 | 76.74 | 44.75 |
+| 2026-12-06 | migros-31100927 | 109.95 | 72.00 |
+| 2026-12-06 | migros-31110055 | 94.95 | 56.00 |
+| 2026-12-06 | migros-31112051 | 90.95 | 45.00 |
+| 2026-12-06 | migros-34010439 | 3732.67 | 2360.00 |
+| 2026-12-06 | migros-34010441 | 3732.67 | 2360.00 |
+| 2026-12-06 | migros-34040289 | 259.95 | 151.00 |
