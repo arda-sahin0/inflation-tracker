@@ -1,48 +1,48 @@
-# Market basket index — 06 December 2026
+# Market basket index — 07 December 2026
 
-- Period: 11 Sep 2026 to 06 Dec 2026 (86 days)
-- **Food & non-alcoholic beverages: 106.02** (+6.02%)
-- Whole basket (incl. household & personal care): 109.65 (+9.65%)
-- Food at the same pace for a year would be: +28.2%
+- Period: 11 Sep 2026 to 07 Dec 2026 (87 days)
+- **Food & non-alcoholic beverages: 106.21** (+6.21%)
+- Whole basket (incl. household & personal care): 109.72 (+9.72%)
+- Food at the same pace for a year would be: +28.8%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.28 | +7.28% |
+| migros | 107.47 | +7.47% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 108.19 | +8.19% |
-| dairy_eggs | 106.66 | +6.66% |
-| drinks | 103.06 | +3.06% |
+| bread_cereals | 108.98 | +8.98% |
+| dairy_eggs | 107.10 | +7.10% |
+| drinks | 103.29 | +3.29% |
 | fruit_nuts | 110.18 | +10.18% |
-| household | 110.14 | +10.14% |
-| meat | 104.36 | +4.36% |
-| oils_fats | 104.06 | +4.06% |
+| household | 109.81 | +9.81% |
+| meat | 105.17 | +5.17% |
+| oils_fats | 103.54 | +3.54% |
 | other_food | 109.49 | +9.49% |
-| personal_care | 128.56 | +28.56% |
-| sugar_sweets | 104.62 | +4.62% |
+| personal_care | 128.71 | +28.71% |
+| sugar_sweets | 104.57 | +4.57% |
 | tea_coffee | 106.49 | +6.49% |
-| vegetables_pulses | 103.11 | +3.11% |
+| vegetables_pulses | 103.30 | +3.30% |
 
 ## Biggest movers since the start
 
 | Product | Store | Now (TL) | Change |
 | --- | --- | --- | --- |
 | Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
-| SPK Jelibon Çilek Yumuşak Şeker 160 G | a101 | 737.50 | +337.0% |
 | Hıyar Kg | migros | 146.95 | +250.3% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 129.32 | +210.5% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
+| Palmolive Smoothies Karpuz 450 Ml | migros | 399.89 | +157.3% |
+| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 66.65 | -55.0% |
 | Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 66.65 | -55.0% |
 | Erüst Ege Salata 125 G | migros | 799.60 | -56.0% |
 | Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
-| Toblerone Sütlü Çikolata 100 G  | a101 | 890.00 | -73.8% |
 
 ## One-day moves over 25% (worth a look)
 
@@ -3037,3 +3037,20 @@
 | 2026-12-06 | migros-34010439 | 3732.67 | 2360.00 |
 | 2026-12-06 | migros-34010441 | 3732.67 | 2360.00 |
 | 2026-12-06 | migros-34040289 | 259.95 | 151.00 |
+| 2026-12-07 | migros-01061910 | 74.95 | 119.95 |
+| 2026-12-07 | migros-05013612 | 49.95 | 62.95 |
+| 2026-12-07 | migros-05013613 | 39.99 | 49.99 |
+| 2026-12-07 | migros-07079692 | 822.94 | 588.18 |
+| 2026-12-07 | migros-07080325 | 1008.33 | 1333.17 |
+| 2026-12-07 | migros-08011751 | 133.30 | 223.30 |
+| 2026-12-07 | migros-08011854 | 133.30 | 223.30 |
+| 2026-12-07 | migros-08040900 | 41.62 | 68.75 |
+| 2026-12-07 | migros-13000297 | 74.95 | 159.95 |
+| 2026-12-07 | migros-13010152 | 74.90 | 159.95 |
+| 2026-12-07 | migros-13010182 | 399.95 | 269.95 |
+| 2026-12-07 | migros-31020486 | 469.95 | 239.95 |
+| 2026-12-07 | migros-34010467 | 5866.00 | 3999.33 |
+| 2026-12-07 | migros-35050412 | 2599.00 | 5799.00 |
+| 2026-12-07 | migros-35060406 | 2599.00 | 5799.00 |
+| 2026-12-07 | migros-46040143 | 74.95 | 99.95 |
+| 2026-12-07 | migros-46040145 | 169.95 | 229.95 |
