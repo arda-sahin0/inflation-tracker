@@ -1,8 +1,8 @@
-# Market basket index — 07 December 2026
+# Market basket index — 08 December 2026
 
-- Period: 11 Sep 2026 to 07 Dec 2026 (87 days)
-- **Food & non-alcoholic beverages: 106.21** (+6.21%)
-- Whole basket (incl. household & personal care): 109.72 (+9.72%)
+- Period: 11 Sep 2026 to 08 Dec 2026 (88 days)
+- **Food & non-alcoholic beverages: 106.29** (+6.29%)
+- Whole basket (incl. household & personal care): 109.80 (+9.80%)
 - Food at the same pace for a year would be: +28.8%
 
 ## By store (food index, each on its own products)
@@ -10,24 +10,24 @@
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.47 | +7.47% |
+| migros | 107.56 | +7.56% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 108.98 | +8.98% |
-| dairy_eggs | 107.10 | +7.10% |
-| drinks | 103.29 | +3.29% |
-| fruit_nuts | 110.18 | +10.18% |
-| household | 109.81 | +9.81% |
-| meat | 105.17 | +5.17% |
+| bread_cereals | 109.06 | +9.06% |
+| dairy_eggs | 107.17 | +7.17% |
+| drinks | 103.30 | +3.30% |
+| fruit_nuts | 110.19 | +10.19% |
+| household | 109.88 | +9.88% |
+| meat | 105.48 | +5.48% |
 | oils_fats | 103.54 | +3.54% |
 | other_food | 109.49 | +9.49% |
-| personal_care | 128.71 | +28.71% |
+| personal_care | 128.78 | +28.78% |
 | sugar_sweets | 104.57 | +4.57% |
-| tea_coffee | 106.49 | +6.49% |
-| vegetables_pulses | 103.30 | +3.30% |
+| tea_coffee | 106.58 | +6.58% |
+| vegetables_pulses | 103.53 | +3.53% |
 
 ## Biggest movers since the start
 
@@ -38,8 +38,8 @@
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 129.32 | +210.5% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
 | Palmolive Smoothies Karpuz 450 Ml | migros | 399.89 | +157.3% |
-| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 66.65 | -55.0% |
 | Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 66.65 | -55.0% |
+| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 66.65 | -55.0% |
 | Erüst Ege Salata 125 G | migros | 799.60 | -56.0% |
 | Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
@@ -3054,3 +3054,7 @@
 | 2026-12-07 | migros-35060406 | 2599.00 | 5799.00 |
 | 2026-12-07 | migros-46040143 | 74.95 | 99.95 |
 | 2026-12-07 | migros-46040145 | 169.95 | 229.95 |
+| 2026-12-08 | migros-12501126 | 199.00 | 249.00 |
+| 2026-12-08 | migros-13000309 | 199.95 | 249.95 |
+| 2026-12-08 | migros-16020208 | 199.00 | 275.00 |
+| 2026-12-08 | migros-28471039 | 94.50 | 136.50 |
