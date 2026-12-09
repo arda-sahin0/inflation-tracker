@@ -1,40 +1,40 @@
-# Market basket index — 08 December 2026
+# Market basket index — 09 December 2026
 
-- Period: 11 Sep 2026 to 08 Dec 2026 (88 days)
-- **Food & non-alcoholic beverages: 106.29** (+6.29%)
-- Whole basket (incl. household & personal care): 109.80 (+9.80%)
-- Food at the same pace for a year would be: +28.8%
+- Period: 11 Sep 2026 to 09 Dec 2026 (89 days)
+- **Food & non-alcoholic beverages: 106.53** (+6.53%)
+- Whole basket (incl. household & personal care): 109.99 (+9.99%)
+- Food at the same pace for a year would be: +29.6%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.56 | +7.56% |
+| migros | 107.81 | +7.81% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
 | bread_cereals | 109.06 | +9.06% |
-| dairy_eggs | 107.17 | +7.17% |
+| dairy_eggs | 107.58 | +7.58% |
 | drinks | 103.30 | +3.30% |
-| fruit_nuts | 110.19 | +10.19% |
-| household | 109.88 | +9.88% |
-| meat | 105.48 | +5.48% |
-| oils_fats | 103.54 | +3.54% |
+| fruit_nuts | 111.47 | +11.47% |
+| household | 110.02 | +10.02% |
+| meat | 105.74 | +5.74% |
+| oils_fats | 103.39 | +3.39% |
 | other_food | 109.49 | +9.49% |
-| personal_care | 128.78 | +28.78% |
+| personal_care | 128.79 | +28.79% |
 | sugar_sweets | 104.57 | +4.57% |
 | tea_coffee | 106.58 | +6.58% |
-| vegetables_pulses | 103.53 | +3.53% |
+| vegetables_pulses | 104.07 | +4.07% |
 
 ## Biggest movers since the start
 
 | Product | Store | Now (TL) | Change |
 | --- | --- | --- | --- |
 | Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
-| Hıyar Kg | migros | 146.95 | +250.3% |
+| Hıyar Kg | migros | 188.95 | +350.4% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 129.32 | +210.5% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
 | Palmolive Smoothies Karpuz 450 Ml | migros | 399.89 | +157.3% |
@@ -3058,3 +3058,18 @@
 | 2026-12-08 | migros-13000309 | 199.95 | 249.95 |
 | 2026-12-08 | migros-16020208 | 199.00 | 275.00 |
 | 2026-12-08 | migros-28471039 | 94.50 | 136.50 |
+| 2026-12-09 | migros-13000308 | 74.95 | 139.95 |
+| 2026-12-09 | migros-27060000 | 188.95 | 314.95 |
+| 2026-12-09 | migros-27135000 | 59.95 | 104.95 |
+| 2026-12-09 | migros-27172017 | 83.95 | 104.95 |
+| 2026-12-09 | migros-27287012 | 24.95 | 41.95 |
+| 2026-12-09 | migros-27300001 | 39.95 | 62.95 |
+| 2026-12-09 | migros-28052000 | 69.95 | 94.50 |
+| 2026-12-09 | migros-28080000 | 49.95 | 62.95 |
+| 2026-12-09 | migros-28130000 | 146.95 | 188.95 |
+| 2026-12-09 | migros-28130013 | 167.95 | 209.95 |
+| 2026-12-09 | migros-28169003 | 104.95 | 136.50 |
+| 2026-12-09 | migros-28210030 | 59.95 | 83.95 |
+| 2026-12-09 | migros-28290034 | 49.95 | 62.95 |
+| 2026-12-09 | migros-28420000 | 24.95 | 36.95 |
+| 2026-12-09 | migros-30120384 | 95.99 | 49.99 |
