@@ -1,43 +1,43 @@
-# Market basket index — 11 December 2026
+# Market basket index — 12 December 2026
 
-- Period: 11 Sep 2026 to 11 Dec 2026 (91 days)
-- **Food & non-alcoholic beverages: 106.41** (+6.41%)
-- Whole basket (incl. household & personal care): 109.17 (+9.17%)
-- Food at the same pace for a year would be: +28.3%
+- Period: 11 Sep 2026 to 12 Dec 2026 (92 days)
+- **Food & non-alcoholic beverages: 106.45** (+6.45%)
+- Whole basket (incl. household & personal care): 109.23 (+9.23%)
+- Food at the same pace for a year would be: +28.1%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.67 | +7.67% |
+| migros | 107.71 | +7.71% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 110.11 | +10.11% |
-| dairy_eggs | 107.75 | +7.75% |
+| bread_cereals | 110.12 | +10.12% |
+| dairy_eggs | 107.83 | +7.83% |
 | drinks | 103.31 | +3.31% |
-| fruit_nuts | 108.89 | +8.89% |
-| household | 107.01 | +7.01% |
-| meat | 105.94 | +5.94% |
+| fruit_nuts | 108.97 | +8.97% |
+| household | 107.19 | +7.19% |
+| meat | 105.82 | +5.82% |
 | oils_fats | 103.46 | +3.46% |
-| other_food | 109.69 | +9.69% |
-| personal_care | 128.00 | +28.00% |
-| sugar_sweets | 104.73 | +4.73% |
+| other_food | 109.73 | +9.73% |
+| personal_care | 128.01 | +28.01% |
+| sugar_sweets | 104.74 | +4.74% |
 | tea_coffee | 106.58 | +6.58% |
-| vegetables_pulses | 103.66 | +3.66% |
+| vegetables_pulses | 103.91 | +3.91% |
 
 ## Biggest movers since the start
 
 | Product | Store | Now (TL) | Change |
 | --- | --- | --- | --- |
+| Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
 | Hıyar Kg | migros | 199.50 | +375.6% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
 | Palmolive Smoothies Karpuz 450 Ml | migros | 399.89 | +157.3% |
-| Hıyar Badem Paket Kg | migros | 209.95 | +150.1% |
 | Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Erüst Salata Karışık 150 G | migros | 666.33 | -58.6% |
@@ -3326,3 +3326,10 @@
 | 2026-12-11 | migros-34346288 | 1749.75 | 1299.75 |
 | 2026-12-11 | migros-35409304 | 3049.88 | 1874.88 |
 | 2026-12-11 | migros-46040139 | 359.95 | 249.95 |
+| 2026-12-12 | migros-10010010 | 865.00 | 1219.00 |
+| 2026-12-12 | migros-10017049 | 865.95 | 1219.00 |
+| 2026-12-12 | migros-13000306 | 299.95 | 199.95 |
+| 2026-12-12 | migros-13010182 | 259.95 | 399.95 |
+| 2026-12-12 | migros-28200015 | 52.50 | 68.50 |
+| 2026-12-12 | migros-28232012 | 57.95 | 83.95 |
+| 2026-12-12 | migros-28320005 | 57.95 | 83.95 |
