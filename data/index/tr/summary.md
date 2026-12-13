@@ -1,32 +1,32 @@
-# Market basket index — 12 December 2026
+# Market basket index — 13 December 2026
 
-- Period: 11 Sep 2026 to 12 Dec 2026 (92 days)
-- **Food & non-alcoholic beverages: 106.45** (+6.45%)
-- Whole basket (incl. household & personal care): 109.23 (+9.23%)
-- Food at the same pace for a year would be: +28.1%
+- Period: 11 Sep 2026 to 13 Dec 2026 (93 days)
+- **Food & non-alcoholic beverages: 106.44** (+6.44%)
+- Whole basket (incl. household & personal care): 109.21 (+9.21%)
+- Food at the same pace for a year would be: +27.8%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.71 | +7.71% |
+| migros | 107.70 | +7.70% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
 | bread_cereals | 110.12 | +10.12% |
-| dairy_eggs | 107.83 | +7.83% |
+| dairy_eggs | 107.86 | +7.86% |
 | drinks | 103.31 | +3.31% |
 | fruit_nuts | 108.97 | +8.97% |
 | household | 107.19 | +7.19% |
 | meat | 105.82 | +5.82% |
 | oils_fats | 103.46 | +3.46% |
-| other_food | 109.73 | +9.73% |
-| personal_care | 128.01 | +28.01% |
+| other_food | 109.61 | +9.61% |
+| personal_care | 127.87 | +27.87% |
 | sugar_sweets | 104.74 | +4.74% |
-| tea_coffee | 106.58 | +6.58% |
+| tea_coffee | 106.60 | +6.60% |
 | vegetables_pulses | 103.91 | +3.91% |
 
 ## Biggest movers since the start
@@ -3333,3 +3333,7 @@
 | 2026-12-12 | migros-28200015 | 52.50 | 68.50 |
 | 2026-12-12 | migros-28232012 | 57.95 | 83.95 |
 | 2026-12-12 | migros-28320005 | 57.95 | 83.95 |
+| 2026-12-13 | migros-06030065 | 469.55 | 224.24 |
+| 2026-12-13 | migros-06030070 | 454.39 | 218.18 |
+| 2026-12-13 | migros-29541514 | 589.11 | 282.14 |
+| 2026-12-13 | migros-34161362 | 190.95 | 107.00 |
