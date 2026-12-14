@@ -1,32 +1,32 @@
-# Market basket index — 13 December 2026
+# Market basket index — 14 December 2026
 
-- Period: 11 Sep 2026 to 13 Dec 2026 (93 days)
-- **Food & non-alcoholic beverages: 106.44** (+6.44%)
-- Whole basket (incl. household & personal care): 109.21 (+9.21%)
-- Food at the same pace for a year would be: +27.8%
+- Period: 11 Sep 2026 to 14 Dec 2026 (94 days)
+- **Food & non-alcoholic beverages: 106.35** (+6.35%)
+- Whole basket (incl. household & personal care): 109.17 (+9.17%)
+- Food at the same pace for a year would be: +27.0%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.70 | +7.70% |
+| migros | 107.60 | +7.60% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 110.12 | +10.12% |
-| dairy_eggs | 107.86 | +7.86% |
-| drinks | 103.31 | +3.31% |
-| fruit_nuts | 108.97 | +8.97% |
-| household | 107.19 | +7.19% |
-| meat | 105.82 | +5.82% |
+| bread_cereals | 110.11 | +10.11% |
+| dairy_eggs | 108.01 | +8.01% |
+| drinks | 103.03 | +3.03% |
+| fruit_nuts | 109.10 | +9.10% |
+| household | 107.27 | +7.27% |
+| meat | 105.02 | +5.02% |
 | oils_fats | 103.46 | +3.46% |
 | other_food | 109.61 | +9.61% |
-| personal_care | 127.87 | +27.87% |
-| sugar_sweets | 104.74 | +4.74% |
-| tea_coffee | 106.60 | +6.60% |
+| personal_care | 127.88 | +27.88% |
+| sugar_sweets | 104.73 | +4.73% |
+| tea_coffee | 106.50 | +6.50% |
 | vegetables_pulses | 103.91 | +3.91% |
 
 ## Biggest movers since the start
@@ -38,7 +38,7 @@
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
 | Wemara Body Scrub Duş Jeli Bronz 500 Ml | migros | 399.90 | +185.8% |
 | Palmolive Smoothies Karpuz 450 Ml | migros | 399.89 | +157.3% |
-| Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
+| Elseve Komple Direnç Dökülme Karşıtı Bakım Şampuanı 300 Ml | migros | 333.17 | -57.5% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Erüst Salata Karışık 150 G | migros | 666.33 | -58.6% |
 | Omo Cold Power Sık Yıkananlar Tüm Renkler Sıvı Deterjan 2500 Ml | migros | 99.98 | -62.1% |
@@ -3337,3 +3337,23 @@
 | 2026-12-13 | migros-06030070 | 454.39 | 218.18 |
 | 2026-12-13 | migros-29541514 | 589.11 | 282.14 |
 | 2026-12-13 | migros-34161362 | 190.95 | 107.00 |
+| 2026-12-14 | migros-03118634 | 359.95 | 259.95 |
+| 2026-12-14 | migros-08040088 | 54.50 | 39.50 |
+| 2026-12-14 | migros-08040089 | 54.50 | 39.50 |
+| 2026-12-14 | migros-08040112 | 54.50 | 39.50 |
+| 2026-12-14 | migros-08040192 | 54.50 | 39.50 |
+| 2026-12-14 | migros-13000307 | 134.95 | 99.95 |
+| 2026-12-14 | migros-13000308 | 139.95 | 99.95 |
+| 2026-12-14 | migros-13010182 | 399.95 | 259.95 |
+| 2026-12-14 | migros-13025476 | 134.95 | 99.95 |
+| 2026-12-14 | migros-26100026 | 139.95 | 69.95 |
+| 2026-12-14 | migros-27270000 | 79.00 | 104.95 |
+| 2026-12-14 | migros-30120389 | 37.33 | 53.33 |
+| 2026-12-14 | migros-30572998 | 104.11 | 218.70 |
+| 2026-12-14 | migros-30572999 | 104.11 | 218.70 |
+| 2026-12-14 | migros-34010467 | 1666.00 | 3999.33 |
+| 2026-12-14 | migros-34243082 | 783.17 | 333.17 |
+| 2026-12-14 | migros-34243083 | 783.17 | 333.17 |
+| 2026-12-14 | migros-46040054 | 249.93 | 177.07 |
+| 2026-12-14 | migros-46040143 | 99.95 | 149.95 |
+| 2026-12-14 | migros-46040145 | 229.95 | 159.95 |
