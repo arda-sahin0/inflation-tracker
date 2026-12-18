@@ -1,33 +1,33 @@
-# Market basket index — 17 December 2026
+# Market basket index — 18 December 2026
 
-- Period: 11 Sep 2026 to 17 Dec 2026 (97 days)
-- **Food & non-alcoholic beverages: 106.88** (+6.88%)
-- Whole basket (incl. household & personal care): 110.14 (+10.14%)
-- Food at the same pace for a year would be: +28.5%
+- Period: 11 Sep 2026 to 18 Dec 2026 (98 days)
+- **Food & non-alcoholic beverages: 106.69** (+6.69%)
+- Whole basket (incl. household & personal care): 110.16 (+10.16%)
+- Food at the same pace for a year would be: +27.3%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 108.15 | +8.15% |
+| migros | 107.95 | +7.95% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
 | bread_cereals | 110.28 | +10.28% |
-| dairy_eggs | 108.69 | +8.69% |
+| dairy_eggs | 108.73 | +8.73% |
 | drinks | 103.32 | +3.32% |
-| fruit_nuts | 110.35 | +10.35% |
-| household | 110.09 | +10.09% |
-| meat | 105.92 | +5.92% |
-| oils_fats | 103.80 | +3.80% |
+| fruit_nuts | 108.90 | +8.90% |
+| household | 110.47 | +10.47% |
+| meat | 105.58 | +5.58% |
+| oils_fats | 103.88 | +3.88% |
 | other_food | 109.59 | +9.59% |
-| personal_care | 127.95 | +27.95% |
+| personal_care | 128.45 | +28.45% |
 | sugar_sweets | 104.94 | +4.94% |
 | tea_coffee | 106.46 | +6.46% |
-| vegetables_pulses | 105.46 | +5.46% |
+| vegetables_pulses | 105.26 | +5.26% |
 
 ## Biggest movers since the start
 
@@ -38,8 +38,8 @@
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.15 | -58.2% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
-| Omo Cold Power Sık Yıkananlar Tüm Renkler Sıvı Deterjan 2500 Ml | migros | 99.98 | -62.1% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
 | Nivea Kadın Sprey Deodorant Fresh Natural 150 Ml | migros | 666.33 | -66.7% |
 | Nivea Men Erkek Spray Deodorant Fresh Active 150 Ml | migros | 666.33 | -66.7% |
@@ -3568,3 +3568,50 @@
 | 2026-12-17 | migros-35019058 | 1999.67 | 666.33 |
 | 2026-12-17 | migros-35019059 | 1999.67 | 666.33 |
 | 2026-12-17 | migros-46040139 | 249.95 | 359.95 |
+| 2026-12-18 | migros-13000308 | 139.95 | 79.95 |
+| 2026-12-18 | migros-13010186 | 279.95 | 189.95 |
+| 2026-12-18 | migros-26100026 | 69.95 | 139.95 |
+| 2026-12-18 | migros-27135000 | 104.95 | 69.95 |
+| 2026-12-18 | migros-27136000 | 94.50 | 62.95 |
+| 2026-12-18 | migros-27162000 | 34.95 | 62.95 |
+| 2026-12-18 | migros-27272037 | 168.69 | 99.94 |
+| 2026-12-18 | migros-27290000 | 115.50 | 79.95 |
+| 2026-12-18 | migros-27300001 | 52.50 | 34.95 |
+| 2026-12-18 | migros-28010004 | 47.50 | 62.95 |
+| 2026-12-18 | migros-29137340 | 333.22 | 622.11 |
+| 2026-12-18 | migros-29147700 | 144.39 | 244.39 |
+| 2026-12-18 | migros-29200035 | 224.92 | 366.58 |
+| 2026-12-18 | migros-29200037 | 224.92 | 366.58 |
+| 2026-12-18 | migros-29200038 | 224.92 | 366.58 |
+| 2026-12-18 | migros-29200077 | 1142.50 | 1785.36 |
+| 2026-12-18 | migros-29250001 | 349.75 | 499.75 |
+| 2026-12-18 | migros-29753818 | 349.88 | 499.88 |
+| 2026-12-18 | migros-29780031 | 179.90 | 299.90 |
+| 2026-12-18 | migros-29786566 | 333.22 | 599.89 |
+| 2026-12-18 | migros-29789919 | 333.22 | 622.11 |
+| 2026-12-18 | migros-29789920 | 333.22 | 622.11 |
+| 2026-12-18 | migros-29789921 | 333.22 | 622.11 |
+| 2026-12-18 | migros-29789922 | 333.22 | 622.11 |
+| 2026-12-18 | migros-29790029 | 224.92 | 366.58 |
+| 2026-12-18 | migros-29869840 | 144.39 | 266.61 |
+| 2026-12-18 | migros-29869844 | 144.39 | 266.61 |
+| 2026-12-18 | migros-30001500 | 545.27 | 981.64 |
+| 2026-12-18 | migros-30120385 | 57.14 | 83.56 |
+| 2026-12-18 | migros-30130512 | 57.33 | 75.99 |
+| 2026-12-18 | migros-30130655 | 69.99 | 94.99 |
+| 2026-12-18 | migros-30131993 | 120.79 | 197.46 |
+| 2026-12-18 | migros-30303243 | 249.95 | 359.00 |
+| 2026-12-18 | migros-30303258 | 319.90 | 497.90 |
+| 2026-12-18 | migros-30348326 | 639.80 | 943.80 |
+| 2026-12-18 | migros-30530509 | 264.50 | 380.90 |
+| 2026-12-18 | migros-30530516 | 79.98 | 183.18 |
+| 2026-12-18 | migros-30530519 | 79.98 | 183.18 |
+| 2026-12-18 | migros-30530544 | 764.92 | 1049.07 |
+| 2026-12-18 | migros-30539773 | 224.88 | 299.88 |
+| 2026-12-18 | migros-30539774 | 224.88 | 299.88 |
+| 2026-12-18 | migros-30560066 | 49.99 | 82.49 |
+| 2026-12-18 | migros-30569760 | 106.60 | 138.60 |
+| 2026-12-18 | migros-30573010 | 152.74 | 243.02 |
+| 2026-12-18 | migros-30589378 | 166.62 | 254.12 |
+| 2026-12-18 | migros-35349018 | 179.95 | 89.95 |
+| 2026-12-18 | migros-46040143 | 149.95 | 99.95 |
