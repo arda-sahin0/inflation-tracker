@@ -1,33 +1,33 @@
-# Market basket index — 18 December 2026
+# Market basket index — 19 December 2026
 
-- Period: 11 Sep 2026 to 18 Dec 2026 (98 days)
-- **Food & non-alcoholic beverages: 106.69** (+6.69%)
-- Whole basket (incl. household & personal care): 110.16 (+10.16%)
-- Food at the same pace for a year would be: +27.3%
+- Period: 11 Sep 2026 to 19 Dec 2026 (99 days)
+- **Food & non-alcoholic beverages: 106.74** (+6.74%)
+- Whole basket (incl. household & personal care): 110.24 (+10.24%)
+- Food at the same pace for a year would be: +27.2%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.95 | +7.95% |
+| migros | 107.99 | +7.99% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
 | bread_cereals | 110.28 | +10.28% |
-| dairy_eggs | 108.73 | +8.73% |
-| drinks | 103.32 | +3.32% |
-| fruit_nuts | 108.90 | +8.90% |
+| dairy_eggs | 108.78 | +8.78% |
+| drinks | 103.31 | +3.31% |
+| fruit_nuts | 108.67 | +8.67% |
 | household | 110.47 | +10.47% |
-| meat | 105.58 | +5.58% |
-| oils_fats | 103.88 | +3.88% |
-| other_food | 109.59 | +9.59% |
-| personal_care | 128.45 | +28.45% |
-| sugar_sweets | 104.94 | +4.94% |
-| tea_coffee | 106.46 | +6.46% |
-| vegetables_pulses | 105.26 | +5.26% |
+| meat | 105.30 | +5.30% |
+| oils_fats | 104.24 | +4.24% |
+| other_food | 109.93 | +9.93% |
+| personal_care | 128.91 | +28.91% |
+| sugar_sweets | 105.00 | +5.00% |
+| tea_coffee | 106.63 | +6.63% |
+| vegetables_pulses | 105.29 | +5.29% |
 
 ## Biggest movers since the start
 
@@ -38,11 +38,11 @@
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
+| Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.15 | -58.2% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.15 | -58.2% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
-| Nivea Kadın Sprey Deodorant Fresh Natural 150 Ml | migros | 666.33 | -66.7% |
-| Nivea Men Erkek Spray Deodorant Fresh Active 150 Ml | migros | 666.33 | -66.7% |
 
 ## One-day moves over 25% (worth a look)
 
@@ -3615,3 +3615,23 @@
 | 2026-12-18 | migros-30589378 | 166.62 | 254.12 |
 | 2026-12-18 | migros-35349018 | 179.95 | 89.95 |
 | 2026-12-18 | migros-46040143 | 149.95 | 99.95 |
+| 2026-12-19 | migros-03221301 | 1799.50 | 3495.00 |
+| 2026-12-19 | migros-03231301 | 3299.50 | 6689.50 |
+| 2026-12-19 | migros-04130229 | 349.95 | 449.95 |
+| 2026-12-19 | migros-04131088 | 219.99 | 379.99 |
+| 2026-12-19 | migros-08079848 | 1610.83 | 1194.17 |
+| 2026-12-19 | migros-09024203 | 275.00 | 434.72 |
+| 2026-12-19 | migros-09100128 | 61.24 | 96.28 |
+| 2026-12-19 | migros-16290763 | 128.06 | 239.63 |
+| 2026-12-19 | migros-16300017 | 374.79 | 820.62 |
+| 2026-12-19 | migros-16300018 | 382.77 | 838.09 |
+| 2026-12-19 | migros-24020029 | 799.95 | 999.95 |
+| 2026-12-19 | migros-25010012 | 1389.95 | 999.95 |
+| 2026-12-19 | migros-27060000 | 188.95 | 314.95 |
+| 2026-12-19 | migros-27162000 | 62.95 | 34.95 |
+| 2026-12-19 | migros-27336011 | 157.50 | 199.50 |
+| 2026-12-19 | migros-35013173 | 666.33 | 1999.67 |
+| 2026-12-19 | migros-35019058 | 666.33 | 1999.67 |
+| 2026-12-19 | migros-35019059 | 666.33 | 1999.67 |
+| 2026-12-19 | migros-35030567 | 666.33 | 1999.67 |
+| 2026-12-19 | migros-46040145 | 159.95 | 199.95 |
