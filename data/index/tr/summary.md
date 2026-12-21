@@ -1,8 +1,8 @@
-# Market basket index — 20 December 2026
+# Market basket index — 21 December 2026
 
-- Period: 11 Sep 2026 to 20 Dec 2026 (100 days)
-- **Food & non-alcoholic beverages: 106.74** (+6.74%)
-- Whole basket (incl. household & personal care): 110.24 (+10.24%)
+- Period: 11 Sep 2026 to 21 Dec 2026 (101 days)
+- **Food & non-alcoholic beverages: 106.81** (+6.81%)
+- Whole basket (incl. household & personal care): 110.28 (+10.28%)
 - Food at the same pace for a year would be: +26.9%
 
 ## By store (food index, each on its own products)
@@ -10,23 +10,23 @@
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.99 | +7.99% |
+| migros | 108.06 | +8.06% |
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 110.28 | +10.28% |
-| dairy_eggs | 108.78 | +8.78% |
+| bread_cereals | 110.30 | +10.30% |
+| dairy_eggs | 108.96 | +8.96% |
 | drinks | 103.31 | +3.31% |
-| fruit_nuts | 108.67 | +8.67% |
-| household | 110.50 | +10.50% |
-| meat | 105.30 | +5.30% |
-| oils_fats | 104.24 | +4.24% |
-| other_food | 109.77 | +9.77% |
-| personal_care | 128.83 | +28.83% |
+| fruit_nuts | 108.77 | +8.77% |
+| household | 110.53 | +10.53% |
+| meat | 105.53 | +5.53% |
+| oils_fats | 104.18 | +4.18% |
+| other_food | 109.96 | +9.96% |
+| personal_care | 128.75 | +28.75% |
 | sugar_sweets | 105.06 | +5.06% |
-| tea_coffee | 106.67 | +6.67% |
+| tea_coffee | 106.70 | +6.70% |
 | vegetables_pulses | 105.29 | +5.29% |
 
 ## Biggest movers since the start
@@ -39,8 +39,8 @@
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
 | Le Petit Marseillais Organik Argan ve Shea Duş Jeli 400Ml | migros | 299.88 | -57.2% |
-| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.15 | -58.2% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.15 | -58.2% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.15 | -58.2% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
 
@@ -3643,3 +3643,10 @@
 | 2026-12-20 | migros-30530074 | 0.13 | 0.21 |
 | 2026-12-20 | migros-34046530 | 237.95 | 135.00 |
 | 2026-12-20 | migros-34049199 | 199.95 | 137.00 |
+| 2026-12-21 | migros-10019207 | 503.90 | 319.80 |
+| 2026-12-21 | migros-13000294 | 399.95 | 259.95 |
+| 2026-12-21 | migros-13000308 | 79.95 | 99.95 |
+| 2026-12-21 | migros-13010182 | 239.95 | 399.95 |
+| 2026-12-21 | migros-16200351 | 225.57 | 371.29 |
+| 2026-12-21 | migros-25010012 | 999.95 | 1389.95 |
+| 2026-12-21 | migros-27286200 | 39.95 | 49.95 |
