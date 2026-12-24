@@ -1,16 +1,16 @@
-# Market basket index — 23 December 2026
+# Market basket index — 24 December 2026
 
-- Period: 11 Sep 2026 to 23 Dec 2026 (103 days)
-- **Food & non-alcoholic beverages: 107.08** (+7.08%)
-- Whole basket (incl. household & personal care): 110.36 (+10.36%)
-- Food at the same pace for a year would be: +27.4%
+- Period: 11 Sep 2026 to 24 Dec 2026 (104 days)
+- **Food & non-alcoholic beverages: 106.93** (+6.93%)
+- Whole basket (incl. household & personal care): 110.12 (+10.12%)
+- Food at the same pace for a year would be: +26.5%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 108.34 | +8.34% |
+| migros | 108.18 | +8.18% |
 
 ## By category
 
@@ -19,15 +19,15 @@
 | bread_cereals | 110.36 | +10.36% |
 | dairy_eggs | 109.60 | +9.60% |
 | drinks | 103.45 | +3.45% |
-| fruit_nuts | 109.14 | +9.14% |
-| household | 110.36 | +10.36% |
-| meat | 105.90 | +5.90% |
-| oils_fats | 104.03 | +4.03% |
-| other_food | 109.91 | +9.91% |
+| fruit_nuts | 108.26 | +8.26% |
+| household | 109.68 | +9.68% |
+| meat | 105.70 | +5.70% |
+| oils_fats | 103.76 | +3.76% |
+| other_food | 109.72 | +9.72% |
 | personal_care | 128.23 | +28.23% |
-| sugar_sweets | 105.68 | +5.68% |
-| tea_coffee | 106.88 | +6.88% |
-| vegetables_pulses | 105.86 | +5.86% |
+| sugar_sweets | 105.67 | +5.67% |
+| tea_coffee | 106.95 | +6.95% |
+| vegetables_pulses | 105.83 | +5.83% |
 
 ## Biggest movers since the start
 
@@ -38,11 +38,11 @@
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
-| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
-| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.15 | -58.2% |
-| Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.15 | -58.2% |
+| Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
 | Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
 
 ## One-day moves over 25% (worth a look)
 
@@ -4003,3 +4003,34 @@
 | 2026-12-23 | migros-34243138 | 687.38 | 449.88 |
 | 2026-12-23 | migros-34255628 | 583.19 | 333.19 |
 | 2026-12-23 | migros-34374264 | 319.90 | 199.90 |
+| 2026-12-24 | migros-03240116 | 3653.37 | 6091.35 |
+| 2026-12-24 | migros-06070026 | 2343.10 | 1377.59 |
+| 2026-12-24 | migros-06070027 | 1998.53 | 1175.00 |
+| 2026-12-24 | migros-16290041 | 261.41 | 194.74 |
+| 2026-12-24 | migros-16290042 | 268.29 | 199.87 |
+| 2026-12-24 | migros-16290043 | 261.41 | 194.74 |
+| 2026-12-24 | migros-16420145 | 962.89 | 678.68 |
+| 2026-12-24 | migros-27134512 | 94.50 | 69.95 |
+| 2026-12-24 | migros-27135000 | 104.95 | 73.50 |
+| 2026-12-24 | migros-27139136 | 104.95 | 73.50 |
+| 2026-12-24 | migros-27307002 | 99.95 | 167.95 |
+| 2026-12-24 | migros-28150034 | 73.50 | 52.50 |
+| 2026-12-24 | migros-28170000 | 83.95 | 104.95 |
+| 2026-12-24 | migros-28210000 | 19.95 | 26.50 |
+| 2026-12-24 | migros-30001421 | 969.26 | 637.63 |
+| 2026-12-24 | migros-30001490 | 357.08 | 190.42 |
+| 2026-12-24 | migros-30001491 | 357.08 | 190.42 |
+| 2026-12-24 | migros-30320074 | 299.95 | 199.95 |
+| 2026-12-24 | migros-30320076 | 299.95 | 199.95 |
+| 2026-12-24 | migros-30320077 | 299.95 | 199.95 |
+| 2026-12-24 | migros-30530496 | 333.30 | 159.97 |
+| 2026-12-24 | migros-30530497 | 333.30 | 159.97 |
+| 2026-12-24 | migros-30530498 | 333.30 | 159.97 |
+| 2026-12-24 | migros-30530499 | 333.30 | 159.97 |
+| 2026-12-24 | migros-30569659 | 185.15 | 123.43 |
+| 2026-12-24 | migros-30710270 | 146.60 | 99.93 |
+| 2026-12-24 | migros-30729999 | 194.60 | 133.27 |
+| 2026-12-24 | migros-31310064 | 2007.12 | 1424.22 |
+| 2026-12-24 | migros-31310201 | 329.97 | 233.30 |
+| 2026-12-24 | migros-31310235 | 1674.75 | 999.75 |
+| 2026-12-24 | migros-31310270 | 2099.50 | 1199.50 |
