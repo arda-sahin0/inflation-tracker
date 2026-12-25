@@ -1,16 +1,16 @@
-# Market basket index — 24 December 2026
+# Market basket index — 25 December 2026
 
-- Period: 11 Sep 2026 to 24 Dec 2026 (104 days)
-- **Food & non-alcoholic beverages: 106.93** (+6.93%)
-- Whole basket (incl. household & personal care): 110.12 (+10.12%)
-- Food at the same pace for a year would be: +26.5%
+- Period: 11 Sep 2026 to 25 Dec 2026 (105 days)
+- **Food & non-alcoholic beverages: 106.85** (+6.85%)
+- Whole basket (incl. household & personal care): 109.77 (+9.77%)
+- Food at the same pace for a year would be: +25.9%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 108.18 | +8.18% |
+| migros | 108.10 | +8.10% |
 
 ## By category
 
@@ -19,15 +19,15 @@
 | bread_cereals | 110.36 | +10.36% |
 | dairy_eggs | 109.60 | +9.60% |
 | drinks | 103.45 | +3.45% |
-| fruit_nuts | 108.26 | +8.26% |
-| household | 109.68 | +9.68% |
-| meat | 105.70 | +5.70% |
+| fruit_nuts | 107.91 | +7.91% |
+| household | 108.33 | +8.33% |
+| meat | 105.60 | +5.60% |
 | oils_fats | 103.76 | +3.76% |
-| other_food | 109.72 | +9.72% |
+| other_food | 109.69 | +9.69% |
 | personal_care | 128.23 | +28.23% |
-| sugar_sweets | 105.67 | +5.67% |
+| sugar_sweets | 105.38 | +5.38% |
 | tea_coffee | 106.95 | +6.95% |
-| vegetables_pulses | 105.83 | +5.83% |
+| vegetables_pulses | 105.81 | +5.81% |
 
 ## Biggest movers since the start
 
@@ -38,8 +38,8 @@
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
+| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
 | Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
-| Komşu Medium Medine Hurması 300 G | migros | 333.00 | -58.4% |
 | Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
@@ -4034,3 +4034,36 @@
 | 2026-12-24 | migros-31310201 | 329.97 | 233.30 |
 | 2026-12-24 | migros-31310235 | 1674.75 | 999.75 |
 | 2026-12-24 | migros-31310270 | 2099.50 | 1199.50 |
+| 2026-12-25 | migros-07030614 | 1629.35 | 977.17 |
+| 2026-12-25 | migros-07040187 | 1629.35 | 977.17 |
+| 2026-12-25 | migros-07040550 | 1499.00 | 899.00 |
+| 2026-12-25 | migros-07040653 | 1873.75 | 1123.75 |
+| 2026-12-25 | migros-07040654 | 1873.75 | 1123.75 |
+| 2026-12-25 | migros-07040655 | 1873.75 | 1123.75 |
+| 2026-12-25 | migros-07040658 | 1499.00 | 899.00 |
+| 2026-12-25 | migros-07045144 | 1665.56 | 998.89 |
+| 2026-12-25 | migros-07045245 | 1499.00 | 899.00 |
+| 2026-12-25 | migros-07048081 | 2240.23 | 1033.33 |
+| 2026-12-25 | migros-07049998 | 1499.00 | 899.00 |
+| 2026-12-25 | migros-09020084 | 420.92 | 263.03 |
+| 2026-12-25 | migros-13025476 | 89.95 | 134.95 |
+| 2026-12-25 | migros-14309058 | 4125.00 | 2908.33 |
+| 2026-12-25 | migros-27307002 | 167.95 | 104.95 |
+| 2026-12-25 | migros-30400973 | 639.80 | 399.80 |
+| 2026-12-25 | migros-30400974 | 106.63 | 66.63 |
+| 2026-12-25 | migros-30400975 | 359.93 | 226.60 |
+| 2026-12-25 | migros-30403280 | 567.44 | 374.94 |
+| 2026-12-25 | migros-30441892 | 121.30 | 83.30 |
+| 2026-12-25 | migros-30622170 | 583.28 | 377.72 |
+| 2026-12-25 | migros-30638706 | 567.44 | 374.94 |
+| 2026-12-25 | migros-30980018 | 1139.46 | 712.11 |
+| 2026-12-25 | migros-30980020 | 724.95 | 439.95 |
+| 2026-12-25 | migros-30980027 | 1167.79 | 757.21 |
+| 2026-12-25 | migros-30980028 | 941.53 | 620.36 |
+| 2026-12-25 | migros-30980042 | 1718.05 | 1073.76 |
+| 2026-12-25 | migros-30980050 | 86.63 | 56.63 |
+| 2026-12-25 | migros-30980051 | 307.38 | 199.88 |
+| 2026-12-25 | migros-30980057 | 983.67 | 638.84 |
+| 2026-12-25 | migros-31310281 | 2249.50 | 999.50 |
+| 2026-12-25 | migros-31310286 | 2249.50 | 999.50 |
+| 2026-12-25 | migros-46040143 | 149.95 | 79.95 |
