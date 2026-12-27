@@ -1,16 +1,16 @@
-# Market basket index — 25 December 2026
+# Market basket index — 27 December 2026
 
-- Period: 11 Sep 2026 to 25 Dec 2026 (105 days)
-- **Food & non-alcoholic beverages: 106.85** (+6.85%)
-- Whole basket (incl. household & personal care): 109.77 (+9.77%)
-- Food at the same pace for a year would be: +25.9%
+- Period: 11 Sep 2026 to 27 Dec 2026 (107 days)
+- **Food & non-alcoholic beverages: 106.73** (+6.73%)
+- Whole basket (incl. household & personal care): 109.65 (+9.65%)
+- Food at the same pace for a year would be: +24.9%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 108.10 | +8.10% |
+| migros | 107.97 | +7.97% |
 
 ## By category
 
@@ -19,30 +19,30 @@
 | bread_cereals | 110.36 | +10.36% |
 | dairy_eggs | 109.60 | +9.60% |
 | drinks | 103.45 | +3.45% |
-| fruit_nuts | 107.91 | +7.91% |
-| household | 108.33 | +8.33% |
-| meat | 105.60 | +5.60% |
-| oils_fats | 103.76 | +3.76% |
+| fruit_nuts | 107.41 | +7.41% |
+| household | 108.12 | +8.12% |
+| meat | 105.09 | +5.09% |
+| oils_fats | 103.72 | +3.72% |
 | other_food | 109.69 | +9.69% |
 | personal_care | 128.23 | +28.23% |
-| sugar_sweets | 105.38 | +5.38% |
+| sugar_sweets | 105.25 | +5.25% |
 | tea_coffee | 106.95 | +6.95% |
-| vegetables_pulses | 105.81 | +5.81% |
+| vegetables_pulses | 105.80 | +5.80% |
 
 ## Biggest movers since the start
 
 | Product | Store | Now (TL) | Change |
 | --- | --- | --- | --- |
 | Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
-| Hıyar Kg | migros | 157.50 | +275.4% |
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
+| Hıyar Kg | migros | 136.50 | +225.4% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
-| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
+| Prima Pampers Aqua Soft Touch Islak Havlu 60'lı | migros | 149.95 | -54.6% |
 | Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
-| Milka Snow Balls Oreo 4 x 28 G | migros | 1419.64 | -63.0% |
-| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
+| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
 
 ## One-day moves over 25% (worth a look)
 
@@ -4067,3 +4067,15 @@
 | 2026-12-25 | migros-31310281 | 2249.50 | 999.50 |
 | 2026-12-25 | migros-31310286 | 2249.50 | 999.50 |
 | 2026-12-25 | migros-46040143 | 149.95 | 79.95 |
+| 2026-12-27 | migros-07040651 | 1873.75 | 1123.75 |
+| 2026-12-27 | migros-13000307 | 134.95 | 99.95 |
+| 2026-12-27 | migros-13000308 | 139.95 | 99.95 |
+| 2026-12-27 | migros-13000309 | 299.95 | 189.95 |
+| 2026-12-27 | migros-13025476 | 134.95 | 99.95 |
+| 2026-12-27 | migros-27081103 | 735.00 | 525.00 |
+| 2026-12-27 | migros-27580004 | 136.50 | 178.50 |
+| 2026-12-27 | migros-28293023 | 146.95 | 104.95 |
+| 2026-12-27 | migros-30530438 | 1359.80 | 999.80 |
+| 2026-12-27 | migros-30622168 | 583.28 | 377.72 |
+| 2026-12-27 | migros-30980021 | 1342.50 | 814.72 |
+| 2026-12-27 | migros-30980053 | 559.80 | 359.80 |
