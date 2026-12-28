@@ -1,16 +1,16 @@
-# Market basket index — 27 December 2026
+# Market basket index — 28 December 2026
 
-- Period: 11 Sep 2026 to 27 Dec 2026 (107 days)
-- **Food & non-alcoholic beverages: 106.73** (+6.73%)
-- Whole basket (incl. household & personal care): 109.65 (+9.65%)
-- Food at the same pace for a year would be: +24.9%
+- Period: 11 Sep 2026 to 28 Dec 2026 (108 days)
+- **Food & non-alcoholic beverages: 106.72** (+6.72%)
+- Whole basket (incl. household & personal care): 109.66 (+9.66%)
+- Food at the same pace for a year would be: +24.6%
 
 ## By store (food index, each on its own products)
 
 | Store | Index | Change |
 | --- | --- | --- |
 | a101 | nan | +nan% |
-| migros | 107.97 | +7.97% |
+| migros | 107.96 | +7.96% |
 
 ## By category
 
@@ -22,9 +22,9 @@
 | fruit_nuts | 107.41 | +7.41% |
 | household | 108.12 | +8.12% |
 | meat | 105.09 | +5.09% |
-| oils_fats | 103.72 | +3.72% |
-| other_food | 109.69 | +9.69% |
-| personal_care | 128.23 | +28.23% |
+| oils_fats | 103.69 | +3.69% |
+| other_food | 109.62 | +9.62% |
+| personal_care | 128.36 | +28.36% |
 | sugar_sweets | 105.25 | +5.25% |
 | tea_coffee | 106.95 | +6.95% |
 | vegetables_pulses | 105.80 | +5.80% |
@@ -34,13 +34,13 @@
 | Product | Store | Now (TL) | Change |
 | --- | --- | --- | --- |
 | Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
-| Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
+| Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Hıyar Kg | migros | 136.50 | +225.4% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
-| Prima Pampers Aqua Soft Touch Islak Havlu 60'lı | migros | 149.95 | -54.6% |
-| Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
 | Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
+| Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
+| Doğanay Elma Sirkesi Pet 500 Ml | migros | 68.00 | -56.4% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
 
@@ -4079,3 +4079,5 @@
 | 2026-12-27 | migros-30622168 | 583.28 | 377.72 |
 | 2026-12-27 | migros-30980021 | 1342.50 | 814.72 |
 | 2026-12-27 | migros-30980053 | 559.80 | 359.80 |
+| 2026-12-28 | migros-06035035 | 155.90 | 68.00 |
+| 2026-12-28 | migros-35349018 | 89.95 | 179.95 |
