@@ -1,9 +1,9 @@
-# Market basket index — 29 December 2026
+# Market basket index — 30 December 2026
 
-- Period: 11 Sep 2026 to 29 Dec 2026 (109 days)
-- **Food & non-alcoholic beverages: 106.82** (+6.82%)
+- Period: 11 Sep 2026 to 30 Dec 2026 (110 days)
+- **Food & non-alcoholic beverages: 106.83** (+6.83%)
 - Whole basket (incl. household & personal care): 109.73 (+9.73%)
-- Food at the same pace for a year would be: +24.7%
+- Food at the same pace for a year would be: +24.5%
 
 ## By store (food index, each on its own products)
 
@@ -19,15 +19,15 @@
 | bread_cereals | 110.36 | +10.36% |
 | dairy_eggs | 109.60 | +9.60% |
 | drinks | 103.45 | +3.45% |
-| fruit_nuts | 108.39 | +8.39% |
+| fruit_nuts | 108.21 | +8.21% |
 | household | 108.12 | +8.12% |
-| meat | 104.81 | +4.81% |
+| meat | 104.78 | +4.78% |
 | oils_fats | 103.69 | +3.69% |
 | other_food | 109.62 | +9.62% |
 | personal_care | 128.36 | +28.36% |
 | sugar_sweets | 105.25 | +5.25% |
 | tea_coffee | 106.95 | +6.95% |
-| vegetables_pulses | 106.10 | +6.10% |
+| vegetables_pulses | 106.37 | +6.37% |
 
 ## Biggest movers since the start
 
@@ -36,13 +36,13 @@
 | Topitop Meyve Aromalı Lolipop 8'li Poşet 11 G | migros | 10586.36 | +700.0% |
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Urban Care Turmeric Honey Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
-| Hıyar Kg | migros | 136.50 | +225.4% |
 | Patlıcan Kemer Kg | migros | 209.95 | +206.5% |
-| Yumoş Deterjan Renkliler 1.5 L + Yumuşatıcı Orkide 1.44 L | migros | 199.97 | -54.5% |
-| Prima Pampers Aqua Soft Touch Islak Havlu 60'lı | migros | 149.95 | -54.6% |
-| Tursil Sıvı Bakım Deterjanı Renkliler 2.7 L | migros | 64.80 | -56.3% |
+| Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
+| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
 | Doğanay Elma Sirkesi Pet 500 Ml | migros | 68.00 | -56.4% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
+| Banat Bio Clean Diş Fırçası | migros | 76.00 | -63.8% |
 
 ## One-day moves over 25% (worth a look)
 
@@ -4088,3 +4088,5 @@
 | 2026-12-29 | migros-27307002 | 104.95 | 59.95 |
 | 2026-12-29 | migros-27336011 | 157.50 | 199.50 |
 | 2026-12-29 | migros-28210030 | 69.95 | 104.95 |
+| 2026-12-30 | migros-28080000 | 83.95 | 104.95 |
+| 2026-12-30 | migros-28150001 | 69.95 | 94.50 |
