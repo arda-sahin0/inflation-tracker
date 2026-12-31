@@ -14,18 +14,20 @@ from types import ModuleType
 from urllib.parse import urlparse
 
 from tracker import ROOT
-from tracker.scrapers import a101, migros
+from tracker.scrapers import a101, migros, sok
 
 IN_CI = os.getenv("GITHUB_ACTIONS") == "true"
 
 
 @dataclass(frozen=True)
 class Store:
+    """One shop. A paused shop is never contacted; its past prices stay in the data."""
     key: str
     name: str
     domain: str
     store_id: int | str
     scraper: ModuleType
+    paused: bool = False
 
 
 @dataclass(frozen=True)
@@ -67,10 +69,13 @@ TURKEY = Market(
     currency="TL",
     timezone=timezone(timedelta(hours=3)),
     site_path="",
-    skip_aisles=frozenset({"Elektronik", "Çiçek", "Evcil Hayvan", "Kitap, Kırtasiye, Oyuncak", "Ev, Yaşam", "Bebek"}),
+    skip_aisles=frozenset({"Elektronik", "Çiçek", "Evcil Hayvan", "Kitap, Kırtasiye, Oyuncak", "Ev, Yaşam", "Bebek",
+                           "Ev ve Yaşam", "Oyuncak", "Evcil Dostlar", "Giyim-Ayakkabı ve Aksesuar",
+                           "Anne-Bebek ve Çocuk"}),
     stores=(
         Store("migros", "Migros", "www.migros.com.tr", 20000000000607, migros),
-        Store("a101", "A101", "www.a101.com.tr", a101.STORE, a101),
+        Store("a101", "A101", "www.a101.com.tr", a101.STORE, a101, paused=True),
+        Store("sok", "ŞOK", "www.sokmarket.com.tr", sok.STORE, sok),
     ),
 )
 

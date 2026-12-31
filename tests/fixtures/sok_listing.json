@@ -1,0 +1,222 @@
+{
+ "results": [
+  {
+   "id": "6044.1.1.13412",
+   "sku": {
+    "id": "6044.1",
+    "breadCrumbs": [
+     {
+      "id": 10,
+      "parentId": null,
+      "rootId": 10,
+      "code": "market",
+      "label": "Market",
+      "path": "market-c-10"
+     },
+     {
+      "id": 460,
+      "parentId": 10,
+      "rootId": 10,
+      "code": "sut-ve-sut-urunleri",
+      "label": "Süt ve Süt Ürünleri",
+      "path": "sut-ve-sut-urunleri-c-460"
+     },
+     {
+      "id": 470,
+      "parentId": 460,
+      "rootId": 10,
+      "code": "sut",
+      "label": "Süt",
+      "path": "sut-c-470"
+     }
+    ]
+   },
+   "product": {
+    "id": "6044",
+    "name": "Mis Pastörize Doğal İçme Sütü 1 L",
+    "stockUnit": "EACH",
+    "path": "mis-pastorize-dogal-icme-sutu-1-l-p-6044"
+   },
+   "hasStock": true,
+   "prices": {
+    "discounted": {
+     "value": 65,
+     "text": "65,00",
+     "currency": "TRY",
+     "symbol": "₺"
+    },
+    "original": {
+     "value": 65,
+     "text": "65,00",
+     "currency": "TRY",
+     "symbol": "₺"
+    }
+   }
+  },
+  {
+   "id": "7501.1.1.13412",
+   "sku": {
+    "id": "7501.1",
+    "breadCrumbs": [
+     {
+      "id": 10,
+      "parentId": null,
+      "rootId": 10,
+      "code": "market",
+      "label": "Market",
+      "path": "market-c-10"
+     },
+     {
+      "id": 460,
+      "parentId": 10,
+      "rootId": 10,
+      "code": "sut-ve-sut-urunleri",
+      "label": "Süt ve Süt Ürünleri",
+      "path": "sut-ve-sut-urunleri-c-460"
+     },
+     {
+      "id": 470,
+      "parentId": 460,
+      "rootId": 10,
+      "code": "sut",
+      "label": "Süt",
+      "path": "sut-c-470"
+     }
+    ]
+   },
+   "product": {
+    "id": "7501",
+    "name": "Mis Bakraçlık Süt Tam Yağlı 1 L",
+    "stockUnit": "EACH",
+    "path": "mis-bakraclik-sut-tam-yagli-1-l-p-7501"
+   },
+   "hasStock": false,
+   "prices": {
+    "discounted": {
+     "value": 72.5,
+     "text": "72,50",
+     "currency": "TRY",
+     "symbol": "₺"
+    },
+    "original": {
+     "value": 72.5,
+     "text": "72,50",
+     "currency": "TRY",
+     "symbol": "₺"
+    }
+   }
+  },
+  {
+   "id": "892321.1.1.13412",
+   "sku": {
+    "id": "892321.1",
+    "breadCrumbs": [
+     {
+      "id": 10,
+      "parentId": null,
+      "rootId": 10,
+      "code": "market",
+      "label": "Market",
+      "path": "market-c-10"
+     },
+     {
+      "id": 20376,
+      "parentId": 10,
+      "rootId": 10,
+      "code": "atistirmaliklar",
+      "label": "Atıştırmalıklar",
+      "path": "atistirmaliklar-c-20376"
+     },
+     {
+      "id": 20383,
+      "parentId": 20376,
+      "rootId": 10,
+      "code": "cips",
+      "label": "Cips",
+      "path": "cips-c-20383"
+     }
+    ]
+   },
+   "product": {
+    "id": "892321",
+    "name": "Funchos Patates Cipsi Kese Kağıdı 250 g",
+    "stockUnit": "EACH",
+    "path": "funchos-patates-cipsi-kese-kagidi-250-g-p-892321"
+   },
+   "hasStock": true,
+   "prices": {
+    "discounted": {
+     "value": 49.9,
+     "text": "49,90",
+     "currency": "TRY",
+     "symbol": "₺"
+    },
+    "original": {
+     "value": 65,
+     "text": "65,00",
+     "currency": "TRY",
+     "symbol": "₺"
+    }
+   }
+  },
+  {
+   "id": "35919.1.1.13412",
+   "sku": {
+    "id": "35919.1",
+    "breadCrumbs": [
+     {
+      "id": 10,
+      "parentId": null,
+      "rootId": 10,
+      "code": "market",
+      "label": "Market",
+      "path": "market-c-10"
+     },
+     {
+      "id": 20,
+      "parentId": 10,
+      "rootId": 10,
+      "code": "meyve-ve-sebze",
+      "label": "Meyve ve Sebze",
+      "path": "meyve-ve-sebze-c-20"
+     },
+     {
+      "id": 30,
+      "parentId": 20,
+      "rootId": 10,
+      "code": "patatessogansarimsak",
+      "label": "Patates, Soğan, Sarımsak",
+      "path": "patates-sogan-sarimsak-c-30"
+     }
+    ]
+   },
+   "product": {
+    "id": "35919",
+    "name": "Patates Kg",
+    "stockUnit": "KG",
+    "path": "patates-kg-p-35919"
+   },
+   "hasStock": true,
+   "prices": {
+    "discounted": {
+     "value": 39.5,
+     "text": "39,50",
+     "currency": "TRY",
+     "symbol": "₺"
+    },
+    "original": {
+     "value": 39.5,
+     "text": "39,50",
+     "currency": "TRY",
+     "symbol": "₺"
+    }
+   }
+  }
+ ],
+ "page": {
+  "size": 20,
+  "totalElements": 4,
+  "totalPages": 1,
+  "number": 0
+ }
+}

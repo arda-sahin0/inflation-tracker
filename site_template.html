@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Daily supermarket price index built from Migros and A101 shelf prices.">
+<meta name="description" content="Daily supermarket price index built from supermarket shelf prices.">
 <title>Market Basket Türkiye</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
 <style>
@@ -24,6 +24,7 @@
   --down: #14945a;
   --s2: #eb6834;
   --s3: #2b62c4;
+  --s4: #8a3fb0;
   --grid: #edf0f4;
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
 }
@@ -42,6 +43,7 @@
     --up: #f06a6a;
     --down: #3cc486;
     --s3: #6f9cf0;
+    --s4: #bd86dc;
     --grid: #1b2738;
     color-scheme: dark;
   }
@@ -78,6 +80,9 @@ button, select { font: inherit; color: inherit; }
 .hero h1 { font-size: clamp(24px, 3.2vw, 34px); line-height: 1.12; letter-spacing: -.02em; margin: 8px 0 10px; font-weight: 800; }
 .hero p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 70ch; }
 .hero .meta { margin-top: 12px; font-size: 12px; color: var(--ink-3); }
+
+.notice { margin-top: 20px; padding: 12px 16px; border-left: 4px solid var(--s2); font-size: 13px; color: var(--ink-2); }
+.notice b { color: var(--ink); }
 
 .chartcard { margin-top: 20px; padding: 16px 18px 12px; }
 .chead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
@@ -125,7 +130,7 @@ select.tab { padding-right: 26px; appearance: none; background-image: linear-gra
 .mv .r { text-align: right; white-space: nowrap; }
 .mv .lv { color: var(--ink-2); padding-right: 0; }
 .badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .03em; padding: 0 5px; border-radius: 2px; margin-right: 5px; color: #fff; background: var(--ink-3); }
-.badge.migros { background: var(--s2); } .badge.a101 { background: #2b62c4; }
+.badge.migros { background: var(--s2); } .badge.a101 { background: #2b62c4; } .badge.sok { background: #8a3fb0; }
 .empty { padding: 18px 14px; color: var(--ink-3); font-size: 13px; border-top: 1px solid var(--line); }
 
 .up { color: var(--up); } .dn { color: var(--down); } .flat { color: var(--ink-3); }
@@ -191,6 +196,8 @@ footer { max-width: 1240px; margin: 0 auto; padding: 14px 16px 30px; border-top:
         <div class="meta" id="meta"></div>
       </article>
 
+      <div class="card notice" id="notice" role="status" hidden></div>
+
       <section class="card chartcard" id="chartcard">
         <div class="chead">
           <h2 id="c-title"></h2>
@@ -242,7 +249,8 @@ const D = __DATA__;
 const CAT_NAMES = {bread_cereals:"Bread & cereals", meat:"Meat", dairy_eggs:"Dairy & eggs", oils_fats:"Oils & fats",
   fruit_nuts:"Fruit & nuts", vegetables_pulses:"Vegetables & pulses", sugar_sweets:"Sugar & sweets",
   other_food:"Other food", tea_coffee:"Tea & coffee", drinks:"Drinks", household:"Household", personal_care:"Personal care"};
-const STORE_COLORS = {migros:"var(--s2)", a101:"var(--s3)"};
+const STORE_COLORS = {migros:"var(--s2)", a101:"var(--s3)", sok:"var(--s4)"};
+const MIN_COMPARE_DAYS = 7;
 const RANGES = [["1W", 7], ["1M", 30], ["3M", 91], ["6M", 182], ["1Y", 365], ["All", null]];
 const PERIOD_LABEL = {d1:"1 day", w1:"1 week", m1:"1 month", all:"since start"};
 
@@ -258,12 +266,17 @@ const arrow = v => ({up:"▲", dn:"▼", flat:""}[dir(v)]);
 const pct = (v, digits = 2) => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(digits) + "%";
 const chip = (v, digits = 2) => `<span class="${dir(v)}">${arrow(v)} ${pct(v, digits)}</span>`;
 const best = s => s.m1 != null ? ["m1", s.m1] : ["all", s.all];
+const DAY = 86400000;
+const MAX_AGE_DAYS = 2;
+const ageDays = s => Math.floor((Date.now() - toDate(s)) / DAY);
+const behind = Object.keys(D.stores).filter(s => D.store_last[s] < D.generated);
+const stale = Object.keys(D.stores).filter(s => behind.includes(s) || ageDays(D.store_last[s]) > MAX_AGE_DAYS);
 const total = c => Object.values(c.counts).reduce((a, b) => a + b, 0);
 
 const SERIES = {
   food: {title:"Food basket", lines:[{key:"food", label:"Food basket", color:"var(--accent)"}]},
   overall: {title:"All items", lines:[{key:"overall", label:"All items", color:"var(--accent)"}]},
-  stores: {title:"Migros vs A101, food", lines:Object.keys(D.stores).map(s => ({key:s, label:D.stores[s], color:STORE_COLORS[s] || "var(--ink-2)"}))},
+  stores: {title:"Shops compared, food", lines:Object.keys(D.stores).map(s => ({key:s, label:D.stores[s], color:STORE_COLORS[s] || "var(--ink-2)"}))},
 };
 D.categories.forEach(c => SERIES[c.key] = {title:catName(c.key), lines:[{key:c.key, label:catName(c.key), color:"var(--accent)"}]});
 
@@ -283,27 +296,38 @@ function headline() {
   if (top && top[p] > 0) parts.push(`${catName(top.key)} led the increase at ${pct(top[p], 1)}`);
   if (low && low[p] < 0) parts.push(`${catName(low.key).toLowerCase()} got cheaper, ${pct(low[p], 1)}`);
   let text = parts.length ? parts.join(", while ") + ". " : "";
-  const st = Object.keys(D.stores).map(s => [D.stores[s], D.stats[s].all]).filter(x => x[1] != null);
-  if (st.length === 2) text += `Since ${fmtDate(D.store_start)}, food at ${st[0][0]} moved ${pct(st[0][1], 1)} against ${pct(st[1][1], 1)} at ${st[1][0]}. `;
+  D.store_pairs.filter(p => toDate(p.end) - toDate(p.start) >= MIN_COMPARE_DAYS * DAY).forEach(p => {
+    text += `From ${fmtDate(p.start)} to ${fmtDate(p.end)}, food at ${D.stores[p.store]} moved ${pct(p.change, 1)} against ${pct(p.reference_change, 1)} at ${D.stores[p.reference]}. `;
+  });
   text += `The whole basket, with household and personal care, is ${pct(D.stats.overall.all, 1)} since ${fmtDate(D.dates[0])}.`;
   document.getElementById("summary").textContent = text;
-  document.getElementById("meta").textContent = num(D.n_today) + " products priced this morning · "
+  document.getElementById("meta").textContent = num(D.n_today) + " products priced on " + fmtDate(D.generated) + " · "
     + Object.entries(D.n_today_store).map(([s, n]) => num(n) + " " + (D.stores[s] || s)).join(" · ");
 }
 
+function notice() {
+  if (!stale.length) return;
+  const parts = stale.map(s => `<b>${esc(D.stores[s])} is out of date.</b> Last prices: ${fmtDate(D.store_last[s], true)}.`);
+  const live = Object.keys(D.stores).filter(s => !behind.includes(s)).map(s => esc(D.stores[s]));
+  if (behind.length) parts.push(`Later index changes come from ${live.join(" and ")} only.`);
+  const el = document.getElementById("notice");
+  el.innerHTML = parts.join(" ");
+  el.hidden = false;
+}
+
 function ticker() {
-  const item = (k, label, s) =>
-    `<button class="tk" data-k="${k}"><span class="n">${label}</span><span class="v">${s.level.toFixed(2)}</span><span class="${dir(s.d1)}">${arrow(s.d1)} ${pct(s.d1)}</span></button>`;
+  const item = (k, label, s, k2) =>
+    `<button class="tk" data-k="${k}"><span class="n">${label}</span><span class="v">${s.level.toFixed(2)}</span>${behind.includes(k2) ? `<span class="flat">on ${fmtDate(D.store_last[k2])}</span>` : `<span class="${dir(s.d1)}">${arrow(s.d1)} ${pct(s.d1)}</span>`}</button>`;
   const el = document.getElementById("ticker");
   el.innerHTML = [item("food", "Food", D.stats.food), item("overall", "All items", D.stats.overall),
-    ...Object.keys(D.stores).map(s => item("stores", D.stores[s], D.stats[s])),
+    ...Object.keys(D.stores).map(s => item("stores", D.stores[s], D.stats[s], s)),
     ...D.categories.map(c => item(c.key, catName(c.key), c))].join("");
   el.onclick = e => { const b = e.target.closest("[data-k]"); if (b) show(b.dataset.k); };
 }
 
 function seriesTabs() {
   const el = document.getElementById("series-tabs");
-  el.innerHTML = [["food", "Food"], ["overall", "All items"], ["stores", "Migros vs A101"]]
+  el.innerHTML = [["food", "Food"], ["overall", "All items"], ["stores", "Shops"]]
     .map(([k, l]) => `<button class="tab" data-k="${k}">${l}</button>`).join("")
     + `<select class="tab" id="cat-select" aria-label="Category"><option value="">Category</option>`
     + D.categories.map(c => `<option value="${c.key}">${catName(c.key)}</option>`).join("") + `</select>`;
@@ -328,6 +352,17 @@ function niceStep(range) {
   return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * mag;
 }
 
+function comparisons(lines, idx) {
+  const line = key => lines.find(l => l.key === key);
+  return D.store_pairs.map(p => {
+    const a = line(p.store), b = line(p.reference);
+    const days = [...idx.keys()].filter(i => a.v[i] != null && b.v[i] != null);
+    if (days.length < 2) return null;
+    const from = days[0], to = days.at(-1), moved = l => chip((l.v[to] / l.v[from] - 1) * 100);
+    return `${esc(a.label)} ${moved(a)} against ${esc(b.label)} ${moved(b)} <span class="rng">${fmtDate(D.dates[idx[from]])} – ${fmtDate(D.dates[idx[to]])}</span>`;
+  }).filter(Boolean);
+}
+
 function drawChart() {
   const def = SERIES[state.series];
   document.querySelectorAll("#series-tabs button").forEach(b => b.classList.toggle("on", b.dataset.k === state.series));
@@ -343,15 +378,15 @@ function drawChart() {
   }
   const idx = [...Array(N - start).keys()].map(i => i + start);
   const lines = def.lines.map(l => ({...l, v: idx.map(i => D.series[l.key][i])}));
-  const change = l => { const a = l.v.find(v => v != null), b = l.v.at(-1); return a != null && b != null ? (b / a - 1) * 100 : null; };
-
-  const first = Math.max(0, lines[0].v.findIndex(v => v != null));
+  const known = [...idx.keys()].filter(i => lines[0].v[i] != null);
+  const first = known.length ? known[0] : 0, end = known.length ? known.at(-1) : idx.length - 1;
+  const change = l => l.v[first] != null && l.v[end] != null ? (l.v[end] / l.v[first] - 1) * 100 : null;
   const lastV = lines[0].v.at(-1);
   document.getElementById("c-title").textContent = def.title;
   document.getElementById("c-level").textContent = lines.length === 1 && lastV != null ? lastV.toFixed(2) : "";
   document.getElementById("c-change").innerHTML = lines.length === 1 ? chip(change(lines[0]))
-    : lines.map(l => `${esc(l.label)} ${chip(change(l))}`).join(" &nbsp; ");
-  document.getElementById("c-range").textContent = fmtDate(D.dates[idx[first]]) + " – " + fmtDate(D.dates[N - 1], true);
+    : comparisons(lines, idx).join("<br>") || "No shared days in this period";
+  document.getElementById("c-range").textContent = lines.length > 1 ? "" : fmtDate(D.dates[idx[first]]) + " – " + fmtDate(D.dates[idx[end]], true);
   document.getElementById("legend").innerHTML = lines.length > 1
     ? lines.map(l => `<span><i style="background:${l.color}"></i>${esc(l.label)}</span>`).join("") : "";
 
@@ -492,13 +527,13 @@ function table() {
   const cell = v => `<td class="${dir(v)}">${v == null ? "—" : arrow(v) + " " + pct(v)}</td>`;
   const row = (k, label, s, weight, counts, cls) =>
     `<tr class="${cls}" data-k="${k}"><td>${label}</td><td>${weight.toFixed(1)}</td><td>${s.level.toFixed(2)}</td>${cell(s.d1)}${cell(s.w1)}${cell(s.m1)}${cell(s.all)}`
-    + stores.map(st => `<td>${num(counts[st] || 0)}</td>`).join("") + `</tr>`;
+    + stores.map(st => `<td>${behind.includes(st) ? "—" : num(counts[st] || 0)}</td>`).join("") + `</tr>`;
   const sum = cats => ({weight:cats.reduce((a, c) => a + c.weight, 0),
     counts:Object.fromEntries(stores.map(st => [st, cats.reduce((a, c) => a + (c.counts[st] || 0), 0)]))});
   const food = sum(D.categories.filter(c => c.food)), all = sum(D.categories);
   const el = document.getElementById("all");
   el.innerHTML = `<thead><tr><th>Category</th><th>Weight</th><th>Index</th><th>1D</th><th>1W</th><th>1M</th><th>Since start</th>`
-    + stores.map(s => `<th>${esc(D.stores[s])} items</th>`).join("") + `</tr></thead><tbody>`
+    + stores.map(s => `<th>${esc(D.stores[s])} items${behind.includes(s) ? ", none since " + fmtDate(D.store_last[s]) : ""}</th>`).join("") + `</tr></thead><tbody>`
     + row("food", "Food basket", D.stats.food, food.weight, food.counts, "lead")
     + row("overall", "All items", D.stats.overall, all.weight, all.counts, "lead")
     + [...D.categories].sort((a, b) => b.weight - a.weight).map(c =>
@@ -509,8 +544,8 @@ function table() {
 
 function method() {
   document.getElementById("method").innerHTML = `
-<div><h3>The method</h3><p>Each product is compared only with itself, per kilo or litre where a package size is known, so a smaller pack at the same price counts as a price rise. Within each shelf the daily changes are combined as a geometric mean, shelves are averaged into categories, and categories are weighted with TurkStat's 2026 CPI division weights.</p></div>
-<div><h3>Food is the headline</h3><p>The food basket covers ten categories at two chains and has the widest coverage, so it is the number to quote. All items adds household cleaning and personal care, which carry a large slice of the official weights.</p></div>
+<div><h3>The method</h3><p>Each product is compared only with itself, per kilo or litre where a package size is known, so a smaller pack at the same price counts as a price rise. Within each shelf the daily changes are combined as a geometric mean, shelves are averaged into categories, and categories are weighted with TurkStat's 2026 CPI division weights. When a shop has no data for more than a few days it is left out, and its old prices are not carried on.</p></div>
+<div><h3>Food is the headline</h3><p>The food basket covers ten categories and has the widest coverage, so it is the number to quote. All items adds household cleaning and personal care, which carry a large slice of the official weights.</p></div>
 <div><h3>Promotions are in here</h3><p>Both chains sometimes put a campaign price in the shelf-price field. ${D.jumps} one-day moves above 25% show up in the period; short dips that snap back are usually that, not inflation. ${DAYS} days is still a short window, so read the direction rather than an annualised figure.</p></div>`;
 }
 
@@ -521,6 +556,7 @@ window.addEventListener("resize", () => {
 });
 
 headline();
+notice();
 ticker();
 seriesTabs();
 drawChart();

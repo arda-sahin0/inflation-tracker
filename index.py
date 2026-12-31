@@ -66,10 +66,29 @@ def add_unit_price(df: pd.DataFrame) -> pd.DataFrame:
 
 def price_table(df: pd.DataFrame) -> pd.DataFrame:
     """Rows = dates, columns = product_id, values = unit price (NaN = no price)."""
-    df = df[df["in_stock"]]
-    table = df.pivot_table(index="date", columns="product_id", values="unit_price", aggfunc="last")
+    stocked = df[df["in_stock"]]
+    table = stocked.pivot_table(index="date", columns="product_id", values="unit_price", aggfunc="last")
     all_days = pd.date_range(table.index.min(), table.index.max(), freq="D")
-    return table.reindex(all_days).ffill(limit=MAX_GAP_DAYS)
+    table = table.reindex(all_days).ffill(limit=MAX_GAP_DAYS)
+    if "store" not in df.columns:
+        return table
+    for _, rows in df.groupby("store"):
+        out = outage_days(rows["date"], all_days)
+        table.loc[out, table.columns.isin(rows["product_id"].unique())] = np.nan
+    return table
+
+
+def outage_days(seen: pd.Series, days: pd.DatetimeIndex) -> pd.Series:
+    """True on days a shop has no data and does not return within MAX_GAP_DAYS.
+
+    A short gap is bridged with the last price, because the first day back then
+    carries the whole change. In an outage nothing closes the gap, so a carried
+    price would only count as "no change" and dilute the shops that do have data.
+    """
+    missing = pd.Series(~days.isin(seen.unique()), index=days)
+    length = missing.groupby((~missing).cumsum()).transform("sum")
+    returns = (~missing)[::-1].cummax()[::-1]
+    return missing & (~returns | (length > MAX_GAP_DAYS))
 
 
 def daily_links(prices: pd.DataFrame) -> pd.Series:
@@ -128,21 +147,55 @@ def build_index(df: pd.DataFrame, weights: dict[str, float], food: list[str]) ->
 
 
 def build_store_index(df: pd.DataFrame, weights: dict[str, float], food: list[str]) -> pd.DataFrame:
-    """Food index per store, each on its own products, all rebased to a shared start day.
+    """Food index per store, each on its own products.
 
-    A store added later (A101 started on 13 Sep) has no earlier prices, so the
-    common start is the first day every store has data. Without the rebase the
-    stores would sit on different base days and not be comparable.
+    The store with the most days is the reference and starts at 100 on the first day it
+    shares with another store. Every other store starts at the reference's level on the
+    first day both have data, so the distance between two lines is always the difference
+    since the newer store joined.
     """
     series = {store: build_index(rows, weights, food)["food"] for store, rows in df.groupby("store")}
     frame = pd.DataFrame(series)
-    complete = frame.dropna(how="any")
-    if complete.empty:
-        raise SystemExit("No single day has prices from every store")
-    start = complete.index.min()
-    out = frame.loc[start:] / frame.loc[start] * 100
+    for store, rows in df.groupby("store"):
+        frame.loc[outage_days(rows["date"], frame.index), store] = np.nan
+    reference = reference_store(frame)
+    joined = {store: shared_days(frame, reference, store) for store in frame.columns if store != reference}
+    joined = {store: days for store, days in joined.items() if len(days)}
+    start = min((days[0] for days in joined.values()), default=frame[reference].first_valid_index())
+    out = frame.loc[start:, [store for store in frame.columns if store == reference or store in joined]].copy()
+    out[reference] *= 100 / out.loc[start, reference]
+    for store, days in joined.items():
+        out[store] *= out.loc[days[0], reference] / out.loc[days[0], store]
     out.index.name = "date"
     return out
+
+
+def reference_store(stores: pd.DataFrame) -> str:
+    """The store with the most days of data, which the others are compared with."""
+    return stores.notna().sum().idxmax()
+
+
+def shared_days(stores: pd.DataFrame, one: str, other: str) -> pd.DatetimeIndex:
+    return stores.index[stores[one].notna() & stores[other].notna()]
+
+
+def store_comparison(stores: pd.DataFrame) -> list[dict]:
+    """Each store against the reference, in percent, only over the days both have data."""
+    reference = reference_store(stores)
+    pairs = []
+    for store in stores.columns:
+        days = shared_days(stores, reference, store)
+        if store == reference or not len(days):
+            continue
+        change = (stores.loc[days[-1]] / stores.loc[days[0]] - 1) * 100
+        pairs.append({"store": store, "reference": reference, "start": days[0], "end": days[-1],
+                      "change": float(change[store]), "reference_change": float(change[reference])})
+    return pairs
+
+
+def last_days(df: pd.DataFrame) -> pd.Series:
+    """The latest day with prices, per shop."""
+    return df.groupby("store")["date"].max()
 
 
 def size_changes(df: pd.DataFrame) -> pd.DataFrame:
@@ -202,12 +255,15 @@ def write_summary(index: pd.DataFrame, stores: pd.DataFrame, changes: pd.DataFra
         "",
         "## By store (food index, each on its own products)",
         "",
-        "| Store | Index | Change |",
+        "| Store | Latest index | Last data |",
         "| --- | --- | --- |",
     ]
     for store in stores.columns:
-        change = stores[store].iloc[-1] / stores[store].iloc[0] - 1
-        lines.append(f"| {store} | {stores[store].iloc[-1]:.2f} | {change * 100:+.2f}% |")
+        known = stores[store].dropna()
+        lines.append(f"| {store} | {known.iloc[-1]:.2f} | {known.index[-1]:%d %b %Y} |")
+    lines += ["", "Compared only over the days both stores have data:", ""]
+    lines += [f"- {p['start']:%d %b %Y} to {p['end']:%d %b %Y}: {p['store']} {p['change']:+.2f}%, "
+              f"{p['reference']} {p['reference_change']:+.2f}%" for p in store_comparison(stores)]
 
     lines += ["", "## By category", "", "| Category | Index | Change |", "| --- | --- | --- |"]
     for category in sorted(c for c in index.columns if c not in ("overall", "food")):

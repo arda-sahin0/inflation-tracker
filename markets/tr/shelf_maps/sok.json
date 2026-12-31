@@ -1,0 +1,390 @@
+{
+  "store": "sok",
+  "shelves": [
+    {
+      "category": "fruit_nuts",
+      "path": "Meyve ve Sebze/Meyve",
+      "group": "Meyve"
+    },
+    {
+      "category": "fruit_nuts",
+      "path": "Meyve ve Sebze/Narenciye",
+      "group": "Meyve"
+    },
+    {
+      "category": "fruit_nuts",
+      "path": "Meyve ve Sebze/Kurutulmuş  Meyve ve Sebze",
+      "group": "Kuru Meyve"
+    },
+    {
+      "category": "fruit_nuts",
+      "path": "Atıştırmalıklar/Kuruyemiş"
+    },
+    {
+      "category": "vegetables_pulses",
+      "path": "Meyve ve Sebze/Sebze",
+      "group": "Sebze"
+    },
+    {
+      "category": "vegetables_pulses",
+      "path": "Meyve ve Sebze/Patates, Soğan, Sarımsak",
+      "group": "Sebze"
+    },
+    {
+      "category": "vegetables_pulses",
+      "path": "Yemeklik Malzemeler/Bakliyat"
+    },
+    {
+      "category": "vegetables_pulses",
+      "path": "Yemeklik Malzemeler/Konserve"
+    },
+    {
+      "category": "vegetables_pulses",
+      "path": "Kahvaltılık/Zeytin"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Ekmek ve Pastane/Ekmek",
+      "group": "Ekmek"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Ekmek ve Pastane/Paketli Ekmekler",
+      "group": "Ekmek"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Ekmek ve Pastane/Katmer, Lavaş ve Bazlama"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Ekmek ve Pastane/Galeta ve Grissini"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Ekmek ve Pastane/Unlu Mamüller"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Yemeklik Malzemeler/Un"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Yemeklik Malzemeler/Makarna ve Mantı"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Yemeklik Malzemeler/Pirinç ve Bulgur"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Kahvaltılık/Kahvaltılık Gevrek"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Atıştırmalıklar/Bisküvi"
+    },
+    {
+      "category": "bread_cereals",
+      "path": "Atıştırmalıklar/Kraker ve Tuzlu Bisküvi",
+      "group": "Kraker"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Kırmızı Et"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Beyaz Et"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Sucuk",
+      "group": "Şarküteri"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Salam",
+      "group": "Şarküteri"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Sosis",
+      "group": "Şarküteri"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Füme Ürünler",
+      "group": "Şarküteri"
+    },
+    {
+      "category": "meat",
+      "path": "Et ve Tavuk ve Şarküteri/Jambon Ürünleri",
+      "group": "Şarküteri"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Süt"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Et ve Tavuk ve Şarküteri/Yumurta"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Beyaz Peynir",
+      "group": "Peynir"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Kaşar Peynir",
+      "group": "Peynir"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Krem Peynir",
+      "group": "Peynir"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Yöresel Peynir",
+      "group": "Peynir"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Yoğurt"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Kaymak ve Krema"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Ayran",
+      "group": "Ayran, Kefir"
+    },
+    {
+      "category": "dairy_eggs",
+      "path": "Süt ve Süt Ürünleri/Kefir",
+      "group": "Ayran, Kefir"
+    },
+    {
+      "category": "oils_fats",
+      "path": "Süt ve Süt Ürünleri/Tereyağ",
+      "group": "Tereyağı"
+    },
+    {
+      "category": "oils_fats",
+      "path": "Yemeklik Malzemeler/Margarin"
+    },
+    {
+      "category": "oils_fats",
+      "path": "Yemeklik Malzemeler/Sıvı Yağlar"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Yemeklik Malzemeler/Mutfak Şeker",
+      "group": "Şeker"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Kahvaltılık/Bal",
+      "group": "Bal, Reçel"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Kahvaltılık/Reçel",
+      "group": "Bal, Reçel"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Kahvaltılık/Tahin, Pekmez ve Helva"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Kahvaltılık/Krem Çikolata ve Ezme"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Atıştırmalıklar/Çikolata",
+      "group": "Çikolata"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Atıştırmalıklar/Draje",
+      "group": "Çikolata"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Atıştırmalıklar/Şekerleme",
+      "group": "Sakız, Şekerleme"
+    },
+    {
+      "category": "sugar_sweets",
+      "path": "Atıştırmalıklar/Sakız",
+      "group": "Sakız, Şekerleme"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Soslar",
+      "group": "Soslar"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Ketçap-Mayonez-Hardal",
+      "group": "Soslar"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Tuz, Baharat, Bulyon ve Harç",
+      "group": "Tuz, Baharat, Harç"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Tuz, Baharat",
+      "group": "Tuz, Baharat, Harç"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Salça"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Turşu"
+    },
+    {
+      "category": "other_food",
+      "path": "Yemeklik Malzemeler/Çorba"
+    },
+    {
+      "category": "tea_coffee",
+      "path": "Kahvaltılık/Çay",
+      "group": "Çay",
+      "name": "cay"
+    },
+    {
+      "category": "tea_coffee",
+      "path": "İçecek/Çay",
+      "group": "Çay",
+      "name": "cay_icecek"
+    },
+    {
+      "category": "tea_coffee",
+      "path": "Kahvaltılık/Kahve",
+      "group": "Kahve",
+      "name": "kahve"
+    },
+    {
+      "category": "tea_coffee",
+      "path": "İçecek/Kahve",
+      "group": "Kahve",
+      "name": "kahve_icecek"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Su"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Maden Suyu"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Kola",
+      "group": "Gazlı İçecek"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Gazoz",
+      "group": "Gazlı İçecek"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Meyve Suyu",
+      "group": "Meyve Suyu"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Limonata, Şalgam ve Şerbet",
+      "group": "Meyve Suyu"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Soğuk Çay",
+      "group": "Soğuk Çay, Kahve"
+    },
+    {
+      "category": "drinks",
+      "path": "İçecek/Soğuk Kahve",
+      "group": "Soğuk Çay, Kahve"
+    },
+    {
+      "category": "household",
+      "path": "Temizlik/Çamaşır",
+      "group": "Çamaşır"
+    },
+    {
+      "category": "household",
+      "path": "Temizlik/Çamaşır Suyu",
+      "group": "Temizlik Ürünleri"
+    },
+    {
+      "category": "household",
+      "path": "Temizlik/Bulaşık"
+    },
+    {
+      "category": "household",
+      "path": "Temizlik/Ev ve Yüzey Temizleyicileri",
+      "group": "Temizlik Ürünleri"
+    },
+    {
+      "category": "household",
+      "path": "Kağıt Ürünler/Tuvalet Kağıdı"
+    },
+    {
+      "category": "household",
+      "path": "Kağıt Ürünler/Kağıt Havlu"
+    },
+    {
+      "category": "household",
+      "path": "Kağıt Ürünler/Peçete"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Ağız Bakım"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Şampuan",
+      "group": "Saç Bakım"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Saç Bakım",
+      "group": "Saç Bakım"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Banyo ve Sabun",
+      "group": "Sabun, Duş Jeli"
+    },
+    {
+      "category": "personal_care",
+      "path": "Temizlik/Banyo ve Sabun",
+      "group": "Sabun, Duş Jeli",
+      "name": "banyo_ve_sabun_temizlik"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Deodorant ve Parfüm"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Hijyenik Ped"
+    },
+    {
+      "category": "personal_care",
+      "path": "Kişisel Bakım ve Kozmetik/Erkek Bakım ve Tıraş"
+    }
+  ]
+}
