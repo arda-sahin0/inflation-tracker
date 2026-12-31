@@ -39,7 +39,9 @@ def change(series: pd.Series, days: int | None) -> float | None:
 
 
 def stats(series: pd.Series) -> dict:
-    out = {key: change(series, days) for key, days in PERIODS.items()}
+    """Level and changes. The periods end today, so a series that stopped earlier has none."""
+    current = pd.notna(series.iloc[-1])
+    out = {key: change(series, days) if current else None for key, days in PERIODS.items()}
     out["all"] = change(series, None)
     out["level"] = round(float(series.dropna().iloc[-1]), 2)
     return out
@@ -77,6 +79,8 @@ def dashboard_data(market: Market) -> dict:
     idx = ix.build_index(df, weights, food)
     stores = ix.build_store_index(df, weights, food)
     names = {store.key: store.name for store in market.stores}
+    shared_end, shared = ix.store_comparison(stores)
+    last = ix.last_days(df)
     dates = idx.index
     categories = [c for c in idx.columns if c not in ("food", "overall")]
 
@@ -94,6 +98,9 @@ def dashboard_data(market: Market) -> dict:
                  | {store: stats(stores[store]) for store in stores.columns},
         "stores": {store: names.get(store, store) for store in stores.columns},
         "store_start": str(stores.index[0].date()),
+        "store_shared": {"end": str(shared_end.date()),
+                         "change": {store: round(float(v), 2) for store, v in shared.items()}},
+        "store_last": {store: str(last[store].date()) for store in stores.columns},
         "categories": [{
             "key": c,
             "food": c in food,

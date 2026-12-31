@@ -79,6 +79,9 @@ button, select { font: inherit; color: inherit; }
 .hero p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 70ch; }
 .hero .meta { margin-top: 12px; font-size: 12px; color: var(--ink-3); }
 
+.notice { margin-top: 20px; padding: 12px 16px; border-left: 4px solid var(--s2); font-size: 13px; color: var(--ink-2); }
+.notice b { color: var(--ink); }
+
 .chartcard { margin-top: 20px; padding: 16px 18px 12px; }
 .chead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
 .chead h2 { margin: 0; font-size: 18px; font-weight: 700; }
@@ -191,6 +194,8 @@ footer { max-width: 1240px; margin: 0 auto; padding: 14px 16px 30px; border-top:
         <div class="meta" id="meta"></div>
       </article>
 
+      <div class="card notice" id="notice" role="status" hidden></div>
+
       <section class="card chartcard" id="chartcard">
         <div class="chead">
           <h2 id="c-title"></h2>
@@ -258,6 +263,11 @@ const arrow = v => ({up:"▲", dn:"▼", flat:""}[dir(v)]);
 const pct = (v, digits = 2) => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(digits) + "%";
 const chip = (v, digits = 2) => `<span class="${dir(v)}">${arrow(v)} ${pct(v, digits)}</span>`;
 const best = s => s.m1 != null ? ["m1", s.m1] : ["all", s.all];
+const DAY = 86400000;
+const MAX_AGE_DAYS = 2;
+const ageDays = s => Math.floor((Date.now() - toDate(s)) / DAY);
+const behind = Object.keys(D.stores).filter(s => D.store_last[s] < D.generated);
+const stale = Object.keys(D.stores).filter(s => behind.includes(s) || ageDays(D.store_last[s]) > MAX_AGE_DAYS);
 const total = c => Object.values(c.counts).reduce((a, b) => a + b, 0);
 
 const SERIES = {
@@ -283,20 +293,30 @@ function headline() {
   if (top && top[p] > 0) parts.push(`${catName(top.key)} led the increase at ${pct(top[p], 1)}`);
   if (low && low[p] < 0) parts.push(`${catName(low.key).toLowerCase()} got cheaper, ${pct(low[p], 1)}`);
   let text = parts.length ? parts.join(", while ") + ". " : "";
-  const st = Object.keys(D.stores).map(s => [D.stores[s], D.stats[s].all]).filter(x => x[1] != null);
-  if (st.length === 2) text += `Since ${fmtDate(D.store_start)}, food at ${st[0][0]} moved ${pct(st[0][1], 1)} against ${pct(st[1][1], 1)} at ${st[1][0]}. `;
+  const st = Object.keys(D.stores).map(s => [D.stores[s], D.store_shared.change[s]]).filter(x => x[1] != null);
+  if (st.length === 2) text += `From ${fmtDate(D.store_start)} to ${fmtDate(D.store_shared.end)}, food at ${st[0][0]} moved ${pct(st[0][1], 1)} against ${pct(st[1][1], 1)} at ${st[1][0]}. `;
   text += `The whole basket, with household and personal care, is ${pct(D.stats.overall.all, 1)} since ${fmtDate(D.dates[0])}.`;
   document.getElementById("summary").textContent = text;
-  document.getElementById("meta").textContent = num(D.n_today) + " products priced this morning · "
+  document.getElementById("meta").textContent = num(D.n_today) + " products priced on " + fmtDate(D.generated) + " · "
     + Object.entries(D.n_today_store).map(([s, n]) => num(n) + " " + (D.stores[s] || s)).join(" · ");
 }
 
+function notice() {
+  if (!stale.length) return;
+  const parts = stale.map(s => `<b>${esc(D.stores[s])} is out of date.</b> Last prices: ${fmtDate(D.store_last[s], true)}.`);
+  const live = Object.keys(D.stores).filter(s => !behind.includes(s)).map(s => esc(D.stores[s]));
+  if (behind.length) parts.push(`Later index changes come from ${live.join(" and ")} only.`);
+  const el = document.getElementById("notice");
+  el.innerHTML = parts.join(" ");
+  el.hidden = false;
+}
+
 function ticker() {
-  const item = (k, label, s) =>
-    `<button class="tk" data-k="${k}"><span class="n">${label}</span><span class="v">${s.level.toFixed(2)}</span><span class="${dir(s.d1)}">${arrow(s.d1)} ${pct(s.d1)}</span></button>`;
+  const item = (k, label, s, k2) =>
+    `<button class="tk" data-k="${k}"><span class="n">${label}</span><span class="v">${s.level.toFixed(2)}</span>${behind.includes(k2) ? `<span class="flat">on ${fmtDate(D.store_last[k2])}</span>` : `<span class="${dir(s.d1)}">${arrow(s.d1)} ${pct(s.d1)}</span>`}</button>`;
   const el = document.getElementById("ticker");
   el.innerHTML = [item("food", "Food", D.stats.food), item("overall", "All items", D.stats.overall),
-    ...Object.keys(D.stores).map(s => item("stores", D.stores[s], D.stats[s])),
+    ...Object.keys(D.stores).map(s => item("stores", D.stores[s], D.stats[s], s)),
     ...D.categories.map(c => item(c.key, catName(c.key), c))].join("");
   el.onclick = e => { const b = e.target.closest("[data-k]"); if (b) show(b.dataset.k); };
 }
@@ -343,15 +363,15 @@ function drawChart() {
   }
   const idx = [...Array(N - start).keys()].map(i => i + start);
   const lines = def.lines.map(l => ({...l, v: idx.map(i => D.series[l.key][i])}));
-  const change = l => { const a = l.v.find(v => v != null), b = l.v.at(-1); return a != null && b != null ? (b / a - 1) * 100 : null; };
-
-  const first = Math.max(0, lines[0].v.findIndex(v => v != null));
+  const known = [...idx.keys()].filter(i => lines.every(l => l.v[i] != null));
+  const first = known.length ? known[0] : 0, end = known.length ? known.at(-1) : idx.length - 1;
+  const change = l => l.v[first] != null && l.v[end] != null ? (l.v[end] / l.v[first] - 1) * 100 : null;
   const lastV = lines[0].v.at(-1);
   document.getElementById("c-title").textContent = def.title;
   document.getElementById("c-level").textContent = lines.length === 1 && lastV != null ? lastV.toFixed(2) : "";
   document.getElementById("c-change").innerHTML = lines.length === 1 ? chip(change(lines[0]))
     : lines.map(l => `${esc(l.label)} ${chip(change(l))}`).join(" &nbsp; ");
-  document.getElementById("c-range").textContent = fmtDate(D.dates[idx[first]]) + " – " + fmtDate(D.dates[N - 1], true);
+  document.getElementById("c-range").textContent = fmtDate(D.dates[idx[first]]) + " – " + fmtDate(D.dates[idx[end]], true);
   document.getElementById("legend").innerHTML = lines.length > 1
     ? lines.map(l => `<span><i style="background:${l.color}"></i>${esc(l.label)}</span>`).join("") : "";
 
@@ -492,13 +512,13 @@ function table() {
   const cell = v => `<td class="${dir(v)}">${v == null ? "—" : arrow(v) + " " + pct(v)}</td>`;
   const row = (k, label, s, weight, counts, cls) =>
     `<tr class="${cls}" data-k="${k}"><td>${label}</td><td>${weight.toFixed(1)}</td><td>${s.level.toFixed(2)}</td>${cell(s.d1)}${cell(s.w1)}${cell(s.m1)}${cell(s.all)}`
-    + stores.map(st => `<td>${num(counts[st] || 0)}</td>`).join("") + `</tr>`;
+    + stores.map(st => `<td>${behind.includes(st) ? "—" : num(counts[st] || 0)}</td>`).join("") + `</tr>`;
   const sum = cats => ({weight:cats.reduce((a, c) => a + c.weight, 0),
     counts:Object.fromEntries(stores.map(st => [st, cats.reduce((a, c) => a + (c.counts[st] || 0), 0)]))});
   const food = sum(D.categories.filter(c => c.food)), all = sum(D.categories);
   const el = document.getElementById("all");
   el.innerHTML = `<thead><tr><th>Category</th><th>Weight</th><th>Index</th><th>1D</th><th>1W</th><th>1M</th><th>Since start</th>`
-    + stores.map(s => `<th>${esc(D.stores[s])} items</th>`).join("") + `</tr></thead><tbody>`
+    + stores.map(s => `<th>${esc(D.stores[s])} items${behind.includes(s) ? ", none since " + fmtDate(D.store_last[s]) : ""}</th>`).join("") + `</tr></thead><tbody>`
     + row("food", "Food basket", D.stats.food, food.weight, food.counts, "lead")
     + row("overall", "All items", D.stats.overall, all.weight, all.counts, "lead")
     + [...D.categories].sort((a, b) => b.weight - a.weight).map(c =>
@@ -509,8 +529,8 @@ function table() {
 
 function method() {
   document.getElementById("method").innerHTML = `
-<div><h3>The method</h3><p>Each product is compared only with itself, per kilo or litre where a package size is known, so a smaller pack at the same price counts as a price rise. Within each shelf the daily changes are combined as a geometric mean, shelves are averaged into categories, and categories are weighted with TurkStat's 2026 CPI division weights.</p></div>
-<div><h3>Food is the headline</h3><p>The food basket covers ten categories at two chains and has the widest coverage, so it is the number to quote. All items adds household cleaning and personal care, which carry a large slice of the official weights.</p></div>
+<div><h3>The method</h3><p>Each product is compared only with itself, per kilo or litre where a package size is known, so a smaller pack at the same price counts as a price rise. Within each shelf the daily changes are combined as a geometric mean, shelves are averaged into categories, and categories are weighted with TurkStat's 2026 CPI division weights. When a shop has no data for more than a few days it is left out, and its old prices are not carried on.</p></div>
+<div><h3>Food is the headline</h3><p>The food basket covers ten categories and has the widest coverage, so it is the number to quote. All items adds household cleaning and personal care, which carry a large slice of the official weights.</p></div>
 <div><h3>Promotions are in here</h3><p>Both chains sometimes put a campaign price in the shelf-price field. ${D.jumps} one-day moves above 25% show up in the period; short dips that snap back are usually that, not inflation. ${DAYS} days is still a short window, so read the direction rather than an annualised figure.</p></div>`;
 }
 
@@ -521,6 +541,7 @@ window.addEventListener("resize", () => {
 });
 
 headline();
+notice();
 ticker();
 seriesTabs();
 drawChart();
