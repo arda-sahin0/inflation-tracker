@@ -79,7 +79,6 @@ def dashboard_data(market: Market) -> dict:
     idx = ix.build_index(df, weights, food)
     stores = ix.build_store_index(df, weights, food)
     names = {store.key: store.name for store in market.stores}
-    shared_end, shared = ix.store_comparison(stores)
     last = ix.last_days(df)
     dates = idx.index
     categories = [c for c in idx.columns if c not in ("food", "overall")]
@@ -97,9 +96,9 @@ def dashboard_data(market: Market) -> dict:
         "stats": {key: stats(idx[key]) for key in ("food", "overall")}
                  | {store: stats(stores[store]) for store in stores.columns},
         "stores": {store: names.get(store, store) for store in stores.columns},
-        "store_start": str(stores.index[0].date()),
-        "store_shared": {"end": str(shared_end.date()),
-                         "change": {store: round(float(v), 2) for store, v in shared.items()}},
+        "store_pairs": [{**pair, "start": str(pair["start"].date()), "end": str(pair["end"].date()),
+                         "change": round(pair["change"], 2), "reference_change": round(pair["reference_change"], 2)}
+                        for pair in ix.store_comparison(stores)],
         "store_last": {store: str(last[store].date()) for store in stores.columns},
         "categories": [{
             "key": c,

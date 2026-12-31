@@ -147,29 +147,50 @@ def build_index(df: pd.DataFrame, weights: dict[str, float], food: list[str]) ->
 
 
 def build_store_index(df: pd.DataFrame, weights: dict[str, float], food: list[str]) -> pd.DataFrame:
-    """Food index per store, each on its own products, all rebased to a shared start day.
+    """Food index per store, each on its own products.
 
-    A store added later (A101 started on 13 Sep) has no earlier prices, so the
-    common start is the first day every store has data. Without the rebase the
-    stores would sit on different base days and not be comparable.
+    The store with the most days is the reference and starts at 100 on the first day it
+    shares with another store. Every other store starts at the reference's level on the
+    first day both have data, so the distance between two lines is always the difference
+    since the newer store joined.
     """
     series = {store: build_index(rows, weights, food)["food"] for store, rows in df.groupby("store")}
     frame = pd.DataFrame(series)
     for store, rows in df.groupby("store"):
         frame.loc[outage_days(rows["date"], frame.index), store] = np.nan
-    complete = frame.dropna(how="any")
-    if complete.empty:
-        raise SystemExit("No single day has prices from every store")
-    start = complete.index.min()
-    out = frame.loc[start:] / frame.loc[start] * 100
+    reference = reference_store(frame)
+    joined = {store: shared_days(frame, reference, store) for store in frame.columns if store != reference}
+    joined = {store: days for store, days in joined.items() if len(days)}
+    start = min((days[0] for days in joined.values()), default=frame[reference].first_valid_index())
+    out = frame.loc[start:, [store for store in frame.columns if store == reference or store in joined]].copy()
+    out[reference] *= 100 / out.loc[start, reference]
+    for store, days in joined.items():
+        out[store] *= out.loc[days[0], reference] / out.loc[days[0], store]
     out.index.name = "date"
     return out
 
 
-def store_comparison(stores: pd.DataFrame) -> tuple[pd.Timestamp, pd.Series]:
-    """The last day every shop has data, and each shop's percent change up to that day."""
-    shared = stores.dropna(how="any")
-    return shared.index[-1], (shared.iloc[-1] / shared.iloc[0] - 1) * 100
+def reference_store(stores: pd.DataFrame) -> str:
+    """The store with the most days of data, which the others are compared with."""
+    return stores.notna().sum().idxmax()
+
+
+def shared_days(stores: pd.DataFrame, one: str, other: str) -> pd.DatetimeIndex:
+    return stores.index[stores[one].notna() & stores[other].notna()]
+
+
+def store_comparison(stores: pd.DataFrame) -> list[dict]:
+    """Each store against the reference, in percent, only over the days both have data."""
+    reference = reference_store(stores)
+    pairs = []
+    for store in stores.columns:
+        days = shared_days(stores, reference, store)
+        if store == reference or not len(days):
+            continue
+        change = (stores.loc[days[-1]] / stores.loc[days[0]] - 1) * 100
+        pairs.append({"store": store, "reference": reference, "start": days[0], "end": days[-1],
+                      "change": float(change[store]), "reference_change": float(change[reference])})
+    return pairs
 
 
 def last_days(df: pd.DataFrame) -> pd.Series:
@@ -222,7 +243,6 @@ def write_summary(index: pd.DataFrame, stores: pd.DataFrame, changes: pd.DataFra
     food_total = latest["food"] / first["food"] - 1
     basket_total = latest["overall"] / first["overall"] - 1
     annual = (1 + food_total) ** (365 / days) - 1 if days else 0.0
-    shared_end, shared = store_comparison(stores)
 
     lines = [
         f"# Market basket index — {index.index[-1]:%d %B %Y}",
@@ -235,14 +255,15 @@ def write_summary(index: pd.DataFrame, stores: pd.DataFrame, changes: pd.DataFra
         "",
         "## By store (food index, each on its own products)",
         "",
-        f"Compared from {stores.index[0]:%d %b %Y} to {shared_end:%d %b %Y}, the last day every store has data.",
-        "",
-        "| Store | Change | Latest index | Last data |",
-        "| --- | --- | --- | --- |",
+        "| Store | Latest index | Last data |",
+        "| --- | --- | --- |",
     ]
     for store in stores.columns:
         known = stores[store].dropna()
-        lines.append(f"| {store} | {shared[store]:+.2f}% | {known.iloc[-1]:.2f} | {known.index[-1]:%d %b %Y} |")
+        lines.append(f"| {store} | {known.iloc[-1]:.2f} | {known.index[-1]:%d %b %Y} |")
+    lines += ["", "Compared only over the days both stores have data:", ""]
+    lines += [f"- {p['start']:%d %b %Y} to {p['end']:%d %b %Y}: {p['store']} {p['change']:+.2f}%, "
+              f"{p['reference']} {p['reference_change']:+.2f}%" for p in store_comparison(stores)]
 
     lines += ["", "## By category", "", "| Category | Index | Change |", "| --- | --- | --- |"]
     for category in sorted(c for c in index.columns if c not in ("overall", "food")):
