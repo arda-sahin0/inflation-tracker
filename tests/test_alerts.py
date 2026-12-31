@@ -4,9 +4,9 @@ from dataclasses import replace
 import pytest
 
 from tracker import alerts
-from tracker.markets import TURKEY
+from tracker.markets import STORES, TURKEY
 
-MIGROS, A101 = (replace(store, paused=False) for store in TURKEY.stores)
+MIGROS, A101 = (replace(STORES[key], paused=False) for key in ("migros", "a101"))
 MARKET = replace(TURKEY, stores=(MIGROS, A101))
 
 

@@ -1485,5 +1485,752 @@
     "shop_category": "islak-mendil-c-49e",
     "max_pages": 3,
     "min_products": 16
+  },
+  {
+    "name": "sok_meyve",
+    "group": "sok:Meyve",
+    "category": "fruit_nuts",
+    "store": "sok",
+    "shop_category": "meyve-ve-sebze-c-20/meyve-c-50",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_narenciye",
+    "group": "sok:Meyve",
+    "category": "fruit_nuts",
+    "store": "sok",
+    "shop_category": "meyve-ve-sebze-c-20/narenciye-c-60",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_kurutulmus_meyve_ve_sebze",
+    "group": "sok:Kuru Meyve",
+    "category": "fruit_nuts",
+    "store": "sok",
+    "shop_category": "meyve-ve-sebze-c-20/kurutulmus-meyve-ve-sebze-c-90",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_kuruyemis",
+    "group": "sok:Kuruyemiş",
+    "category": "fruit_nuts",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/kuruyemis-c-20382",
+    "max_pages": 1,
+    "min_products": 14
+  },
+  {
+    "name": "sok_sebze",
+    "group": "sok:Sebze",
+    "category": "vegetables_pulses",
+    "store": "sok",
+    "shop_category": "meyve-ve-sebze-c-20/sebze-c-40",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_patates_sogan_sarimsak",
+    "group": "sok:Sebze",
+    "category": "vegetables_pulses",
+    "store": "sok",
+    "shop_category": "meyve-ve-sebze-c-20/patates-sogan-sarimsak-c-30",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_bakliyat",
+    "group": "sok:Bakliyat",
+    "category": "vegetables_pulses",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/bakliyat-c-1820",
+    "max_pages": 1,
+    "min_products": 5
+  },
+  {
+    "name": "sok_konserve",
+    "group": "sok:Konserve",
+    "category": "vegetables_pulses",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/konserve-c-1850",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_zeytin",
+    "group": "sok:Zeytin",
+    "category": "vegetables_pulses",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/zeytin-c-900",
+    "max_pages": 1,
+    "min_products": 7
+  },
+  {
+    "name": "sok_ekmek",
+    "group": "sok:Ekmek",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "ekmek-ve-pastane-c-1250/ekmek-c-1240",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_paketli_ekmekler",
+    "group": "sok:Ekmek",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "ekmek-ve-pastane-c-1250/paketli-ekmekler-c-1270",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_katmer_lavas_ve_bazlama",
+    "group": "sok:Katmer, Lavaş ve Bazlama",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "ekmek-ve-pastane-c-1250/katmer-lavas-ve-bazlama-c-1280",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_galeta_ve_grissini",
+    "group": "sok:Galeta ve Grissini",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "ekmek-ve-pastane-c-1250/galeta-ve-grissini-c-1300",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_unlu_mamuller",
+    "group": "sok:Unlu Mamüller",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "ekmek-ve-pastane-c-1250/unlu-mamuller-c-29110",
+    "max_pages": 1,
+    "min_products": 7
+  },
+  {
+    "name": "sok_un",
+    "group": "sok:Un",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/un-c-1782",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_makarna_ve_manti",
+    "group": "sok:Makarna ve Mantı",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/makarna-ve-manti-c-1800",
+    "max_pages": 1,
+    "min_products": 19
+  },
+  {
+    "name": "sok_pirinc_ve_bulgur",
+    "group": "sok:Pirinç ve Bulgur",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/pirinc-ve-bulgur-c-1810",
+    "max_pages": 1,
+    "min_products": 8
+  },
+  {
+    "name": "sok_kahvaltilik_gevrek",
+    "group": "sok:Kahvaltılık Gevrek",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/kahvaltilik-gevrek-c-950",
+    "max_pages": 1,
+    "min_products": 11
+  },
+  {
+    "name": "sok_biskuvi",
+    "group": "sok:Bisküvi",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/biskuvi-c-20378",
+    "max_pages": 1,
+    "min_products": 46
+  },
+  {
+    "name": "sok_kraker_ve_tuzlu_biskuvi",
+    "group": "sok:Kraker",
+    "category": "bread_cereals",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/kraker-ve-tuzlu-biskuvi-c-20380",
+    "max_pages": 1,
+    "min_products": 13
+  },
+  {
+    "name": "sok_kirmizi_et",
+    "group": "sok:Kırmızı Et",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/kirmizi-et-c-170",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_beyaz_et",
+    "group": "sok:Beyaz Et",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/beyaz-et-c-180",
+    "max_pages": 1,
+    "min_products": 5
+  },
+  {
+    "name": "sok_sucuk",
+    "group": "sok:Şarküteri",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/sucuk-c-200",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_salam",
+    "group": "sok:Şarküteri",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/salam-c-31229",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_sosis",
+    "group": "sok:Şarküteri",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/sosis-c-31228",
+    "max_pages": 1,
+    "min_products": 1
+  },
+  {
+    "name": "sok_fume_urunler",
+    "group": "sok:Şarküteri",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/fume-urunler-c-29728",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_jambon_urunleri",
+    "group": "sok:Şarküteri",
+    "category": "meat",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/jambon-urunleri-c-29859",
+    "max_pages": 1,
+    "min_products": 1
+  },
+  {
+    "name": "sok_sut",
+    "group": "sok:Süt",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/sut-c-470",
+    "max_pages": 1,
+    "min_products": 12
+  },
+  {
+    "name": "sok_yumurta",
+    "group": "sok:Yumurta",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "et-ve-tavuk-ve-sarkuteri-c-160/yumurta-c-190",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_beyaz_peynir",
+    "group": "sok:Peynir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/beyaz-peynir-c-500",
+    "max_pages": 1,
+    "min_products": 9
+  },
+  {
+    "name": "sok_kasar_peynir",
+    "group": "sok:Peynir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/kasar-peynir-c-520",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_krem_peynir",
+    "group": "sok:Peynir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/krem-peynir-c-510",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_yoresel_peynir",
+    "group": "sok:Peynir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/yoresel-peynir-c-530",
+    "max_pages": 1,
+    "min_products": 5
+  },
+  {
+    "name": "sok_yogurt",
+    "group": "sok:Yoğurt",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/yogurt-c-480",
+    "max_pages": 1,
+    "min_products": 11
+  },
+  {
+    "name": "sok_kaymak_ve_krema",
+    "group": "sok:Kaymak ve Krema",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/kaymak-ve-krema-c-540",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_ayran",
+    "group": "sok:Ayran, Kefir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/ayran-c-31109",
+    "max_pages": 1,
+    "min_products": 1
+  },
+  {
+    "name": "sok_kefir",
+    "group": "sok:Ayran, Kefir",
+    "category": "dairy_eggs",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/kefir-c-31110",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_tereyag",
+    "group": "sok:Tereyağı",
+    "category": "oils_fats",
+    "store": "sok",
+    "shop_category": "sut-ve-sut-urunleri-c-460/tereyag-c-31602",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_margarin",
+    "group": "sok:Margarin",
+    "category": "oils_fats",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/margarin-c-31727",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_sivi_yaglar",
+    "group": "sok:Sıvı Yağlar",
+    "category": "oils_fats",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/sivi-yaglar-c-1780",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_mutfak_seker",
+    "group": "sok:Şeker",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/mutfak-seker-c-1790",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_bal",
+    "group": "sok:Bal, Reçel",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/bal-c-920",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_recel",
+    "group": "sok:Bal, Reçel",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/recel-c-910",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_tahin_pekmez_ve_helva",
+    "group": "sok:Tahin, Pekmez ve Helva",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/tahin-pekmez-ve-helva-c-940",
+    "max_pages": 1,
+    "min_products": 7
+  },
+  {
+    "name": "sok_krem_cikolata_ve_ezme",
+    "group": "sok:Krem Çikolata ve Ezme",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/krem-cikolata-ve-ezme-c-930",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_cikolata",
+    "group": "sok:Çikolata",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/cikolata-c-20377",
+    "max_pages": 1,
+    "min_products": 53
+  },
+  {
+    "name": "sok_draje",
+    "group": "sok:Çikolata",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/draje-c-20384",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_sekerleme",
+    "group": "sok:Sakız, Şekerleme",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/sekerleme-c-20388",
+    "max_pages": 1,
+    "min_products": 24
+  },
+  {
+    "name": "sok_sakiz",
+    "group": "sok:Sakız, Şekerleme",
+    "category": "sugar_sweets",
+    "store": "sok",
+    "shop_category": "atistirmaliklar-c-20376/sakiz-c-20387",
+    "max_pages": 1,
+    "min_products": 18
+  },
+  {
+    "name": "sok_soslar",
+    "group": "sok:Soslar",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/soslar-c-28733",
+    "max_pages": 1,
+    "min_products": 9
+  },
+  {
+    "name": "sok_ketcap_mayonez_hardal",
+    "group": "sok:Soslar",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/ketcap-mayonez-hardal-c-31355",
+    "max_pages": 1,
+    "min_products": 7
+  },
+  {
+    "name": "sok_tuz_baharat_bulyon_ve_harc",
+    "group": "sok:Tuz, Baharat, Harç",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/tuz-baharat-bulyon-ve-harc-c-1890",
+    "max_pages": 1,
+    "min_products": 18
+  },
+  {
+    "name": "sok_tuz_baharat",
+    "group": "sok:Tuz, Baharat, Harç",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/tuz-baharat-c-1890",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_salca",
+    "group": "sok:Salça",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/salca-c-1830",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_tursu",
+    "group": "sok:Turşu",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/tursu-c-1860",
+    "max_pages": 1,
+    "min_products": 4
+  },
+  {
+    "name": "sok_corba",
+    "group": "sok:Çorba",
+    "category": "other_food",
+    "store": "sok",
+    "shop_category": "yemeklik-malzemeler-c-1770/corba-c-28478",
+    "max_pages": 1,
+    "min_products": 9
+  },
+  {
+    "name": "sok_cay",
+    "group": "sok:Çay",
+    "category": "tea_coffee",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/cay-c-960",
+    "max_pages": 1,
+    "min_products": 19
+  },
+  {
+    "name": "sok_cay_icecek",
+    "group": "sok:Çay",
+    "category": "tea_coffee",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/cay-c-20391",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_kahve",
+    "group": "sok:Kahve",
+    "category": "tea_coffee",
+    "store": "sok",
+    "shop_category": "kahvaltilik-c-890/kahve-c-43178",
+    "max_pages": 1,
+    "min_products": 21
+  },
+  {
+    "name": "sok_kahve_icecek",
+    "group": "sok:Kahve",
+    "category": "tea_coffee",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/kahve-c-20393",
+    "max_pages": 1,
+    "min_products": 7
+  },
+  {
+    "name": "sok_su",
+    "group": "sok:Su",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/su-c-20506",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_maden_suyu",
+    "group": "sok:Maden Suyu",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/maden-suyu-c-20507",
+    "max_pages": 1,
+    "min_products": 10
+  },
+  {
+    "name": "sok_kola",
+    "group": "sok:Gazlı İçecek",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/kola-c-20508",
+    "max_pages": 1,
+    "min_products": 13
+  },
+  {
+    "name": "sok_gazoz",
+    "group": "sok:Gazlı İçecek",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/gazoz-c-20509",
+    "max_pages": 1,
+    "min_products": 12
+  },
+  {
+    "name": "sok_meyve_suyu",
+    "group": "sok:Meyve Suyu",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/meyve-suyu-c-20510",
+    "max_pages": 1,
+    "min_products": 16
+  },
+  {
+    "name": "sok_limonata_salgam_ve_serbet",
+    "group": "sok:Meyve Suyu",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/limonata-salgam-ve-serbet-c-20511",
+    "max_pages": 1,
+    "min_products": 6
+  },
+  {
+    "name": "sok_soguk_cay",
+    "group": "sok:Soğuk Çay, Kahve",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/soguk-cay-c-31729",
+    "max_pages": 1,
+    "min_products": 16
+  },
+  {
+    "name": "sok_soguk_kahve",
+    "group": "sok:Soğuk Çay, Kahve",
+    "category": "drinks",
+    "store": "sok",
+    "shop_category": "icecek-c-20505/soguk-kahve-c-31730",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_camasir",
+    "group": "sok:Çamaşır",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "temizlik-c-20647/camasir-c-20649",
+    "max_pages": 1,
+    "min_products": 29
+  },
+  {
+    "name": "sok_camasir_suyu",
+    "group": "sok:Temizlik Ürünleri",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "temizlik-c-20647/camasir-suyu-c-20518",
+    "max_pages": 1,
+    "min_products": 5
+  },
+  {
+    "name": "sok_bulasik",
+    "group": "sok:Bulaşık",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "temizlik-c-20647/bulasik-c-20648",
+    "max_pages": 1,
+    "min_products": 19
+  },
+  {
+    "name": "sok_ev_ve_yuzey_temizleyicileri",
+    "group": "sok:Temizlik Ürünleri",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "temizlik-c-20647/ev-ve-yuzey-temizleyicileri-c-20750",
+    "max_pages": 1,
+    "min_products": 21
+  },
+  {
+    "name": "sok_tuvalet_kagidi",
+    "group": "sok:Tuvalet Kağıdı",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "kagit-urunler-c-20875/tuvalet-kagidi-c-20751",
+    "max_pages": 1,
+    "min_products": 3
+  },
+  {
+    "name": "sok_kagit_havlu",
+    "group": "sok:Kağıt Havlu",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "kagit-urunler-c-20875/kagit-havlu-c-20752",
+    "max_pages": 1,
+    "min_products": 5
+  },
+  {
+    "name": "sok_pecete",
+    "group": "sok:Peçete",
+    "category": "household",
+    "store": "sok",
+    "shop_category": "kagit-urunler-c-20875/pecete-c-20753",
+    "max_pages": 1,
+    "min_products": 2
+  },
+  {
+    "name": "sok_agiz_bakim",
+    "group": "sok:Ağız Bakım",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/agiz-bakim-c-20397",
+    "max_pages": 1,
+    "min_products": 24
+  },
+  {
+    "name": "sok_sampuan",
+    "group": "sok:Saç Bakım",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/sampuan-c-30122",
+    "max_pages": 1,
+    "min_products": 27
+  },
+  {
+    "name": "sok_sac_bakim",
+    "group": "sok:Saç Bakım",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/sac-bakim-c-30247",
+    "max_pages": 1,
+    "min_products": 12
+  },
+  {
+    "name": "sok_banyo_ve_sabun",
+    "group": "sok:Sabun, Duş Jeli",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/banyo-ve-sabun-c-20398",
+    "max_pages": 1,
+    "min_products": 10
+  },
+  {
+    "name": "sok_banyo_ve_sabun_temizlik",
+    "group": "sok:Sabun, Duş Jeli",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "temizlik-c-20647/banyo-ve-sabun-c-20517",
+    "max_pages": 1,
+    "min_products": 8
+  },
+  {
+    "name": "sok_deodorant_ve_parfum",
+    "group": "sok:Deodorant ve Parfüm",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/deodorant-ve-parfum-c-20399",
+    "max_pages": 1,
+    "min_products": 35
+  },
+  {
+    "name": "sok_hijyenik_ped",
+    "group": "sok:Hijyenik Ped",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/hijyenik-ped-c-20629",
+    "max_pages": 1,
+    "min_products": 16
+  },
+  {
+    "name": "sok_erkek_bakim_ve_tiras",
+    "group": "sok:Erkek Bakım ve Tıraş",
+    "category": "personal_care",
+    "store": "sok",
+    "shop_category": "kisisel-bakim-ve-kozmetik-c-20395/erkek-bakim-ve-tiras-c-20632",
+    "max_pages": 1,
+    "min_products": 12
   }
 ]

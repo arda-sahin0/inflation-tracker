@@ -9,6 +9,7 @@ A daily price index for Turkish supermarkets, built from online shelf prices sin
 | Shop | Status | Products per day |
 | --- | --- | --- |
 | Migros | active | 7,793 on 31 Dec 2026 |
+| ŞOK | active, added 31 Dec 2026 | 1,607 on 31 Dec 2026 |
 | A101 | paused, last data 3 Dec 2026 | 5,039 on 3 Dec 2026 |
 
 A101 has refused the tracker since 4 December 2026, now with a Cloudflare bot challenge, and its membership terms
@@ -31,7 +32,8 @@ size is known. Categories are weighted with TurkStat's 2026 CPI division weights
 - **Up to 3 days:** the last price is carried over, and the first day back holds the whole change.
 - **Longer, or not back yet:** the shop is left out. Prices are never estimated. If it returns, the index
   continues from its new prices, so the change during the gap is not counted.
-- **Comparing shops:** only up to the last day that every shop has data.
+- **Comparing shops:** each shop is compared with Migros, only over the days both have data.
+- **New shops:** a shop counts from its second day, so joining never moves the index.
 - **On the website:** a notice names each out-of-date shop and its last date.
 
 ## Alerts
