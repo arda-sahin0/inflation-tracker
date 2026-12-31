@@ -21,11 +21,13 @@ IN_CI = os.getenv("GITHUB_ACTIONS") == "true"
 
 @dataclass(frozen=True)
 class Store:
+    """One shop. A paused shop is never contacted; its past prices stay in the data."""
     key: str
     name: str
     domain: str
     store_id: int | str
     scraper: ModuleType
+    paused: bool = False
 
 
 @dataclass(frozen=True)
@@ -70,7 +72,7 @@ TURKEY = Market(
     skip_aisles=frozenset({"Elektronik", "Çiçek", "Evcil Hayvan", "Kitap, Kırtasiye, Oyuncak", "Ev, Yaşam", "Bebek"}),
     stores=(
         Store("migros", "Migros", "www.migros.com.tr", 20000000000607, migros),
-        Store("a101", "A101", "www.a101.com.tr", a101.STORE, a101),
+        Store("a101", "A101", "www.a101.com.tr", a101.STORE, a101, paused=True),
     ),
 )
 

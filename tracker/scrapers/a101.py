@@ -5,6 +5,7 @@ from datetime import date
 import requests
 
 from tracker.naming import parse_size
+from tracker.scrapers import Blocked, check
 
 TOKEN = "dbmk89vnr"
 STORE = "VS032"
@@ -39,7 +40,7 @@ def to_sku(value: str) -> str:
 
 def fetch_product(sku: str) -> dict:
     r = requests.get(API, params={**PARAMS, "sku": sku}, headers=HEADERS, timeout=15)
-    r.raise_for_status()
+    check(r)
     body = r.json()
     if "product" not in body:
         raise RuntimeError(f"No product in A101 response for {sku}: {body}")
@@ -78,7 +79,7 @@ def list_category(aisle_id: str) -> dict:
     if aisle_id not in _aisles:
         response = requests.get(LIST_URL, params={**PARAMS, "categoryId": aisle_id, "v": 3},
                                 headers=HEADERS, timeout=60)
-        response.raise_for_status()
+        check(response)
         body = response.json()
         if "children" not in body:
             raise RuntimeError(f"A101 aisle {aisle_id}: no shelves in the response")
@@ -168,6 +169,8 @@ def crawl(skip: set[str], sleep: float = SLEEP_SECONDS, log=print) -> dict:
         time.sleep(sleep)
         try:
             aisle = list_category(aisle_id)
+        except Blocked:
+            raise
         except Exception as e:
             log(f"      {aisle_id}: no aisle ({type(e).__name__})")
             continue

@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 import requests
 
 from tracker.naming import parse_size
+from tracker.scrapers import Blocked, check
 
 URL = "https://www.migros.com.tr/rest/products/screens/{sku}"
 SEARCH_URL = "https://www.migros.com.tr/rest/search/screens/products"
@@ -42,7 +43,7 @@ def to_sku(value: str) -> str:
 
 def _get_json(url: str, params: dict | None = None) -> dict:
     response = requests.get(url, params=params or {}, headers=HEADERS, timeout=20)
-    response.raise_for_status()
+    check(response)
     body = response.json()
     if not body.get("successful"):
         raise RuntimeError(f"Migros returned successful=false for {url}")
@@ -102,6 +103,8 @@ def detect_page_param(query: str | None = None, shop_category: str | None = None
     for candidate in PAGE_PARAM_CANDIDATES:
         try:
             second = listing_page(query, shop_category, page=2, page_param=candidate)["storeProductInfos"]
+        except Blocked:
+            raise
         except Exception:
             continue
         if second and second[0]["sku"] != first[0]["sku"]:
