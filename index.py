@@ -66,10 +66,29 @@ def add_unit_price(df: pd.DataFrame) -> pd.DataFrame:
 
 def price_table(df: pd.DataFrame) -> pd.DataFrame:
     """Rows = dates, columns = product_id, values = unit price (NaN = no price)."""
-    df = df[df["in_stock"]]
-    table = df.pivot_table(index="date", columns="product_id", values="unit_price", aggfunc="last")
+    stocked = df[df["in_stock"]]
+    table = stocked.pivot_table(index="date", columns="product_id", values="unit_price", aggfunc="last")
     all_days = pd.date_range(table.index.min(), table.index.max(), freq="D")
-    return table.reindex(all_days).ffill(limit=MAX_GAP_DAYS)
+    table = table.reindex(all_days).ffill(limit=MAX_GAP_DAYS)
+    if "store" not in df.columns:
+        return table
+    for _, rows in df.groupby("store"):
+        out = outage_days(rows["date"], all_days)
+        table.loc[out, table.columns.isin(rows["product_id"].unique())] = np.nan
+    return table
+
+
+def outage_days(seen: pd.Series, days: pd.DatetimeIndex) -> pd.Series:
+    """True on days a shop has no data and does not return within MAX_GAP_DAYS.
+
+    A short gap is bridged with the last price, because the first day back then
+    carries the whole change. In an outage nothing closes the gap, so a carried
+    price would only count as "no change" and dilute the shops that do have data.
+    """
+    missing = pd.Series(~days.isin(seen.unique()), index=days)
+    length = missing.groupby((~missing).cumsum()).transform("sum")
+    returns = (~missing)[::-1].cummax()[::-1]
+    return missing & (~returns | (length > MAX_GAP_DAYS))
 
 
 def daily_links(prices: pd.DataFrame) -> pd.Series:
@@ -136,6 +155,8 @@ def build_store_index(df: pd.DataFrame, weights: dict[str, float], food: list[st
     """
     series = {store: build_index(rows, weights, food)["food"] for store, rows in df.groupby("store")}
     frame = pd.DataFrame(series)
+    for store, rows in df.groupby("store"):
+        frame.loc[outage_days(rows["date"], frame.index), store] = np.nan
     complete = frame.dropna(how="any")
     if complete.empty:
         raise SystemExit("No single day has prices from every store")
@@ -143,6 +164,17 @@ def build_store_index(df: pd.DataFrame, weights: dict[str, float], food: list[st
     out = frame.loc[start:] / frame.loc[start] * 100
     out.index.name = "date"
     return out
+
+
+def store_comparison(stores: pd.DataFrame) -> tuple[pd.Timestamp, pd.Series]:
+    """The last day every shop has data, and each shop's percent change up to that day."""
+    shared = stores.dropna(how="any")
+    return shared.index[-1], (shared.iloc[-1] / shared.iloc[0] - 1) * 100
+
+
+def last_days(df: pd.DataFrame) -> pd.Series:
+    """The latest day with prices, per shop."""
+    return df.groupby("store")["date"].max()
 
 
 def size_changes(df: pd.DataFrame) -> pd.DataFrame:
@@ -190,6 +222,7 @@ def write_summary(index: pd.DataFrame, stores: pd.DataFrame, changes: pd.DataFra
     food_total = latest["food"] / first["food"] - 1
     basket_total = latest["overall"] / first["overall"] - 1
     annual = (1 + food_total) ** (365 / days) - 1 if days else 0.0
+    shared_end, shared = store_comparison(stores)
 
     lines = [
         f"# Market basket index — {index.index[-1]:%d %B %Y}",
@@ -202,12 +235,14 @@ def write_summary(index: pd.DataFrame, stores: pd.DataFrame, changes: pd.DataFra
         "",
         "## By store (food index, each on its own products)",
         "",
-        "| Store | Index | Change |",
-        "| --- | --- | --- |",
+        f"Compared from {stores.index[0]:%d %b %Y} to {shared_end:%d %b %Y}, the last day every store has data.",
+        "",
+        "| Store | Change | Latest index | Last data |",
+        "| --- | --- | --- | --- |",
     ]
     for store in stores.columns:
-        change = stores[store].iloc[-1] / stores[store].iloc[0] - 1
-        lines.append(f"| {store} | {stores[store].iloc[-1]:.2f} | {change * 100:+.2f}% |")
+        known = stores[store].dropna()
+        lines.append(f"| {store} | {shared[store]:+.2f}% | {known.iloc[-1]:.2f} | {known.index[-1]:%d %b %Y} |")
 
     lines += ["", "## By category", "", "| Category | Index | Change |", "| --- | --- | --- |"]
     for category in sorted(c for c in index.columns if c not in ("overall", "food")):
