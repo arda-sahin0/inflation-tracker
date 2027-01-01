@@ -1,33 +1,39 @@
-# Market basket index — 31 December 2026
+# Market basket index — 01 January 2027
 
-- Period: 11 Sep 2026 to 31 Dec 2026 (111 days)
-- **Food & non-alcoholic beverages: 106.84** (+6.84%)
-- Whole basket (incl. household & personal care): 109.81 (+9.81%)
-- Food at the same pace for a year would be: +24.3%
+- Period: 11 Sep 2026 to 01 Jan 2027 (112 days)
+- **Food & non-alcoholic beverages: 106.66** (+6.66%)
+- Whole basket (incl. household & personal care): 109.56 (+9.56%)
+- Food at the same pace for a year would be: +23.4%
 
 ## By store (food index, each on its own products)
 
-| Store | Index | Change |
+| Store | Latest index | Last data |
 | --- | --- | --- |
-| a101 | nan | +nan% |
-| migros | 108.08 | +8.08% |
+| a101 | 104.23 | 03 Dec 2026 |
+| migros | 107.99 | 01 Jan 2027 |
+| sok | 107.99 | 01 Jan 2027 |
+
+Compared only over the days both stores have data:
+
+- 13 Sep 2026 to 03 Dec 2026: a101 +4.23%, migros +7.55%
+- 01 Jan 2027 to 01 Jan 2027: sok +0.00%, migros +0.00%
 
 ## By category
 
 | Category | Index | Change |
 | --- | --- | --- |
-| bread_cereals | 110.36 | +10.36% |
-| dairy_eggs | 109.60 | +9.60% |
-| drinks | 103.45 | +3.45% |
-| fruit_nuts | 108.21 | +8.21% |
-| household | 108.49 | +8.49% |
-| meat | 104.96 | +4.96% |
-| oils_fats | 103.69 | +3.69% |
-| other_food | 109.62 | +9.62% |
-| personal_care | 128.33 | +28.33% |
-| sugar_sweets | 105.25 | +5.25% |
-| tea_coffee | 106.89 | +6.89% |
-| vegetables_pulses | 106.37 | +6.37% |
+| bread_cereals | 110.41 | +10.41% |
+| dairy_eggs | 109.66 | +9.66% |
+| drinks | 103.42 | +3.42% |
+| fruit_nuts | 106.59 | +6.59% |
+| household | 107.51 | +7.51% |
+| meat | 104.34 | +4.34% |
+| oils_fats | 104.12 | +4.12% |
+| other_food | 109.80 | +9.80% |
+| personal_care | 128.95 | +28.95% |
+| sugar_sweets | 105.29 | +5.29% |
+| tea_coffee | 106.86 | +6.86% |
+| vegetables_pulses | 106.12 | +6.12% |
 
 ## Biggest movers since the start
 
@@ -38,10 +44,10 @@
 | Urban Care Lavender Vanilia Duş Jeli 750 Ml | migros | 666.60 | +257.2% |
 | Patlıcan Kemer Kg | migros | 209.95 | +206.5% |
 | Duru Sıvı Sabun Zeytinyağlı 3 L | migros | 126.65 | +204.1% |
-| Tursil Sıvı Bakım Deterjanı Siyahlar 2.7 L | migros | 64.80 | -56.3% |
 | Doğanay Elma Sirkesi Pet 500 Ml | migros | 68.00 | -56.4% |
-| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
+| Portakal Sıkma File Kg | migros | 29.95 | -59.3% |
 | Perwoll Çiçek Ferah Yumuşatıcı ve Siyah Deterjan 1.2 L 1.485 L | migros | 0.13 | -63.6% |
+| Perwoll Çiçek Ferah Yumuşatıcı ve Renkli Deterjan 1.2 L + 1.485 L | migros | 0.13 | -63.6% |
 | Banat Bio Clean Diş Fırçası | migros | 76.00 | -63.8% |
 
 ## One-day moves over 25% (worth a look)
@@ -4110,3 +4116,17 @@
 | 2026-12-31 | migros-30610426 | 124.07 | 165.45 |
 | 2026-12-31 | migros-30710270 | 99.93 | 146.60 |
 | 2026-12-31 | migros-34243149 | 2342.71 | 1428.43 |
+| 2027-01-01 | migros-13010184 | 299.95 | 219.95 |
+| 2027-01-01 | migros-14401501 | 2750.00 | 3450.00 |
+| 2027-01-01 | migros-27300001 | 41.95 | 29.95 |
+| 2027-01-01 | migros-30001417 | 135.10 | 84.43 |
+| 2027-01-01 | migros-30530456 | 135.10 | 84.43 |
+| 2027-01-01 | migros-30530499 | 159.97 | 333.30 |
+| 2027-01-01 | migros-30560517 | 106.60 | 134.60 |
+| 2027-01-01 | migros-31031754 | 99.95 | 179.95 |
+| 2027-01-01 | migros-31031807 | 149.95 | 299.95 |
+| 2027-01-01 | migros-31310270 | 1199.50 | 2099.50 |
+| 2027-01-01 | migros-31310290 | 1199.50 | 2099.50 |
+| 2027-01-01 | migros-31315461 | 1199.50 | 2099.50 |
+| 2027-01-01 | migros-31315463 | 1199.50 | 2099.50 |
+| 2027-01-01 | migros-46040145 | 159.95 | 199.95 |
